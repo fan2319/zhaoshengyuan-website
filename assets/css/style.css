@@ -2165,3 +2165,82 @@ body[data-lang="ru"] .x-tab{line-height:1.65}
   .navdrop-hg .nd-lead,.navdrop-hg .nd-sub,.navdrop-hg .nd-foot a{ transition:none; }
   .navdrop-hg .nd-sub:hover{ transform:none; }
 }
+
+/* ============================================================
+   V3.9.2 · 香槟金字色体系（深蓝底文字可读性 + 高端化）
+   ① LED / 家居寝具 hero 大标题：被 .zone-story h2{color:var(--zone-fg)}
+      覆盖成 #1b2430 深墨蓝，落在 #162f45 深蓝底上对比度仅约 1.1:1。
+   ② 品牌源流下拉标题由象牙白升级为香槟金渐变，与 hero 统一品牌语言。
+   基础色先给纯金色香槟 #e8cd94 作回退，支持 background-clip:text 的
+   浏览器再显示金渐变，任何情况下都不会出现"隐形文字"。
+   ============================================================ */
+
+/* ---------- 深蓝 hero 区 ---------- */
+#led .x-hero h2,
+#bedding .x-hero h2{
+  color:#e8cd94;
+  font-weight:300;
+  letter-spacing:.035em;
+  text-shadow:0 1px 18px rgba(226,199,141,.16);
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  #led .x-hero h2,
+  #bedding .x-hero h2{
+    background:linear-gradient(100deg,#f6e8c8 0%,#e8cd94 42%,#d8b76b 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    text-shadow:none;
+  }
+}
+#led .x-eyebrow,
+#bedding .x-eyebrow{
+  color:#e8cd94;
+  letter-spacing:.28em;
+}
+#led .x-lead,
+#bedding .x-lead{
+  color:rgba(244,241,232,.90);
+  letter-spacing:.015em;
+}
+#led .x-supplier,
+#bedding .x-supplier{
+  color:rgba(244,241,232,.86);
+}
+#led .x-supplier b,
+#bedding .x-supplier b{
+  color:#f0dcae;
+}
+
+/* ---------- 品牌源流下拉：金色升级 ---------- */
+.navdrop-hg .nd-lead{
+  color:#e8cd94;
+  letter-spacing:.055em;
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .navdrop-hg .nd-lead{
+    background:linear-gradient(100deg,#f6e8c8 0%,#e8cd94 48%,#d8b76b 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+}
+.navdrop-hg .nd-lead:hover{ color:#f6e8c8; }
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .navdrop-hg .nd-lead:hover{
+    background:linear-gradient(100deg,#fff6e2 0%,#f0dcae 60%,#e3c891 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+}
+.navdrop-hg .nd-desc{
+  color:rgba(240,236,226,.88);
+}
+.navdrop-hg .nd-kicker,
+.navdrop-hg .nd-sub,
+.navdrop-hg .nd-foot a{ color:#e3c891; }
+.navdrop-hg .nd-sub:hover,
+.navdrop-hg .nd-foot a:hover{ color:#f6e8c8; }
+.navdrop-hg .nd-kicker::before,
+.navdrop-hg .nd-sub{ border-color:rgba(226,199,141,.55); }
