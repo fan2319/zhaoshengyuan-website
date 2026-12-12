@@ -2244,3 +2244,100 @@ body[data-lang="ru"] .x-tab{line-height:1.65}
 .navdrop-hg .nd-foot a:hover{ color:#f6e8c8; }
 .navdrop-hg .nd-kicker::before,
 .navdrop-hg .nd-sub{ border-color:rgba(226,199,141,.55); }
+
+/* ============================================================
+   V3.9.3 · 浅色商务体系（暖白留白 + 深墨蓝文字 + 香槟金细线）
+   思路：深蓝大面积铺底既压暗页面，也是前几轮反复出现"文字看不见"的
+   根源（.zone-story / .nd-lead 等深色文字规则落到深蓝底上）。
+   改为国际 B2B 站常用的暖白留白骨架，深墨蓝只用于文字、按钮与页脚，
+   金色收敛为细线、眉标与点缀，并在浅底上统一换成深金 #8a6a2e
+   以保证 ≥4.5:1。首页主视觉换为产地直采 × 跨境物流的晨光摄影。
+   ============================================================ */
+
+/* ---------- 首页首屏：左文右图 ---------- */
+.hero{background:linear-gradient(100deg,#faf7f0 0%,#f6f2e9 46%,#ece7dc 100%)}
+.hero-bg{opacity:1;background-position:center right;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.28) 28%,#000 62%);
+  mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.28) 28%,#000 62%)}
+.hero::after{background:linear-gradient(90deg,rgba(250,247,240,.96) 0%,rgba(250,247,240,.80) 32%,
+  rgba(250,247,240,.14) 68%,rgba(250,247,240,0) 100%)}
+.hero::before{opacity:.30}
+.hero-inner{text-align:left;color:#12293a}
+.hero .eyebrow{justify-content:flex-start;color:#8a6a2e}
+.hero-inner h1{color:#12293a}
+.hero-inner .lead{color:#43535f;margin-left:0}
+.hero-cta{justify-content:flex-start}
+.hero-facts{justify-content:flex-start}
+.hero-facts li{background:rgba(255,255,255,.78);border:1px solid rgba(194,161,99,.46)}
+.hero-facts li:hover{background:rgba(255,255,255,.92)}
+.hero-facts b{color:#8a6a2e}
+.hero-facts span{color:#5b6a78}
+.hero .btn.ghost,.hero button.btn.ghost{color:#12293a;background:transparent;
+  border-color:rgba(138,106,46,.65)}
+.hero .btn.ghost:hover,.hero button.btn.ghost:hover{background:rgba(194,161,99,.16);
+  border-color:#8a6a2e;box-shadow:0 8px 22px rgba(122,96,50,.14)}
+@media (max-width:860px){
+  .hero-inner{text-align:center}
+  .hero .eyebrow{justify-content:center}
+  .hero-cta,.hero-facts{justify-content:center}
+  .hero-inner .lead{margin-left:auto;margin-right:auto}
+  .hero-bg{opacity:.42;-webkit-mask-image:none;mask-image:none}
+  .hero::after{background:linear-gradient(180deg,rgba(250,247,240,.95),rgba(250,247,240,.86))}
+}
+
+/* ---------- LED / 家居寝具 hero：暖白底 + 深墨蓝到深金渐变标题 ---------- */
+.x-hero,.x-hero-warm{background:linear-gradient(120deg,#f8f5ed 0%,#f1ede3 100%);color:#12293a}
+.x-hero:after{background:radial-gradient(circle,rgba(194,161,99,.20),transparent 68%)}
+#led .x-eyebrow,#bedding .x-eyebrow{color:#8a6a2e}
+#led .x-hero h2,#bedding .x-hero h2{
+  color:#12293a;background:none;-webkit-background-clip:border-box;background-clip:border-box;
+  text-shadow:none;
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  #led .x-hero h2,#bedding .x-hero h2{
+    background:linear-gradient(100deg,#12293a 0%,#1d4760 58%,#7d612f 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+}
+#led .x-lead,#bedding .x-lead{color:#43535f}
+#led .x-supplier,#bedding .x-supplier{border-top-color:rgba(26,58,92,.18);color:#5b6a78}
+#led .x-supplier b,#bedding .x-supplier b{color:#12293a}
+.x-rfq{background:linear-gradient(110deg,#eee8da,#f6f1e7);color:#12293a;
+  border:1px solid rgba(194,161,99,.5);border-radius:3px}
+.x-rfq h3{color:#12293a}
+.x-rfq .x-kicker{color:#7d612f}
+
+/* ---------- 品牌源流下拉：浅暖白卡片 ---------- */
+.navdrop-hg{
+  color:#12293a;
+  background:radial-gradient(circle at 88% -10%,rgba(194,161,99,.16),transparent 46%),
+             linear-gradient(158deg,#fdfbf6 0%,#f5f1e8 100%);
+  border:1px solid rgba(194,161,99,.55);
+  box-shadow:0 30px 80px rgba(20,30,40,.17),inset 0 1px 0 rgba(255,255,255,.92);
+}
+.navdrop-hg::before{background:#fdfbf6;border-color:rgba(194,161,99,.55)}
+.navdrop-hg .nd-col{border-right-color:rgba(194,161,99,.30)}
+.navdrop-hg .nd-kicker{color:#8a6a2e}
+.navdrop-hg .nd-kicker::before{background:#8a6a2e}
+.navdrop-hg .nd-lead{color:#12293a;border-bottom-color:rgba(26,58,92,.16)}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .navdrop-hg .nd-lead{
+    background:linear-gradient(100deg,#12293a 0%,#1d4760 52%,#7d612f 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+}
+.navdrop-hg .nd-lead:hover{color:#7d612f}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .navdrop-hg .nd-lead:hover{
+    background:linear-gradient(100deg,#1d4760,#7d612f);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+}
+.navdrop-hg .nd-desc{color:#43535f}
+.navdrop-hg .nd-kicker,.navdrop-hg .nd-sub,.navdrop-hg .nd-foot a{color:#8a6a2e}
+.navdrop-hg .nd-sub:hover,.navdrop-hg .nd-foot a:hover{color:#5c431a}
+.navdrop-hg .nd-kicker::before,.navdrop-hg .nd-sub{border-color:rgba(138,106,46,.6)}
+.navdrop-hg .nd-foot{border-top-color:rgba(194,161,99,.34);background:rgba(255,255,255,.55)}
+@media (max-width:860px){
+  .navdrop-hg .nd-col{border-bottom-color:rgba(194,161,99,.28)}
+}
