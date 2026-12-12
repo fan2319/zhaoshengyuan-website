@@ -97,6 +97,16 @@
               </div>
             </div>
           </div>
+          <!-- V3.9 扩展品类：保持三列 Mega Menu 主体，新业务线以横条呈现 -->
+          <div class="nd-more">
+            <span class="nd-more-k" data-i18n="drop.moreLabel"></span>
+            <a href="#/products/led" class="nd-more-a">
+              <b data-i18n="drop.ledTitle"></b><small data-i18n="drop.ledDesc"></small></a>
+            <a href="#/products/bedding" class="nd-more-a">
+              <b data-i18n="drop.bedTitle"></b><small data-i18n="drop.bedDesc"></small></a>
+            <a href="#ledSpecs" class="nd-more-link" data-i18n="drop.ledSpecs"></a>
+            <a href="#bedSpecs" class="nd-more-link" data-i18n="drop.bedSpecs"></a>
+          </div>
           <div class="nd-foot">
             <a href="#/products/tea" data-cat="all" data-sub="all" data-i18n="drop.all"></a>
             <span class="nd-foot-sep"></span>
@@ -190,7 +200,7 @@
 
 <!-- ================= 公司简介 · 首页只讲昭盛元 =================
      V3.3：首页不再承载茶叶 / 瓷器 / 流体设备 / 史料 / FAQ / 条款。
-     这里只说明公司主体与三条业务方向，卡片是通往产品中心的入口。
+     这里只说明公司主体与各条业务方向，卡片是通往产品中心的入口。
      ============================================================ -->
 <section id="homeIntro" class="home-intro zone-story" data-view="home">
   <div class="container">
@@ -215,6 +225,18 @@
         <span class="ic-n">03</span>
         <h3 data-i18n="intro.laneMach"></h3>
         <p data-i18n="intro.laneMachD"></p>
+        <span class="ic-go" data-i18n="intro.go"></span>
+      </a>
+      <a class="intro-card" href="#/products/led">
+        <span class="ic-n">04</span>
+        <h3 data-i18n="intro.laneLed"></h3>
+        <p data-i18n="intro.laneLedD"></p>
+        <span class="ic-go" data-i18n="intro.go"></span>
+      </a>
+      <a class="intro-card" href="#/products/bedding">
+        <span class="ic-n">05</span>
+        <h3 data-i18n="intro.laneBed"></h3>
+        <p data-i18n="intro.laneBedD"></p>
         <span class="ic-go" data-i18n="intro.go"></span>
       </a>
     </div>
@@ -252,7 +274,7 @@
 
 
 <!-- ================= 产品中心 · 品类切换 =================
-     与首页的「业务线入口」呼应：进入产品中心后，三个品类只显示当前一个。
+     与首页的「业务线入口」呼应：进入产品中心后，五个品类只显示当前一个。
      ============================================================ -->
 <div class="panebar" id="paneBar" data-view="products">
   <div class="container">
@@ -261,6 +283,8 @@
       <a href="#/products/tea"       data-pane="tea"       data-i18n="pane.tea"></a>
       <a href="#/products/porcelain" data-pane="porcelain" data-i18n="pane.porc"></a>
       <a href="#/products/machinery" data-pane="machinery" data-i18n="pane.mach"></a>
+      <a href="#/products/led"       data-pane="led"       data-i18n="pane.led"></a>
+      <a href="#/products/bedding"   data-pane="bedding"   data-i18n="pane.bed"></a>
     </div>
   </div>
 </div>
@@ -489,6 +513,93 @@
 
     <div class="m-rfq" id="mRfq"></div>
     <p class="m-note" id="mNote"></p>
+  </div>
+</section>
+
+
+<!-- ================= V3.9 · LED 灯珠 / 光电元件（独立业务线） ================= -->
+<section id="led" data-view="products" data-pane="led" class="x-sec zone-story">
+  <div class="x-hero">
+    <div class="container">
+      <p class="x-eyebrow" id="ledEyebrow"></p>
+      <h2 id="ledTitle"></h2>
+      <p class="x-lead" id="ledLead"></p>
+      <button type="button" class="x-btn" data-rfq="led" id="ledCta"></button>
+      <div class="x-supplier"><b id="ledSupplierName"></b><span id="ledSupplierRole"></span><span id="ledSupplierAddr"></span></div>
+    </div>
+  </div>
+  <div class="container x-body">
+    <div id="ledSpecs" class="x-specs-anchor">
+      <p class="x-kicker" data-i18n="specs.ledTitle"></p>
+      <div class="x-param-strip">
+        <div class="x-param-cell"><b>lm</b><span data-i18n="x.ledFlux"></span></div>
+        <div class="x-param-cell"><b>CCT / Ra</b><span data-i18n="x.ledCct"></span></div>
+        <div class="x-param-cell"><b>V</b><span data-i18n="x.ledVolt"></span></div>
+        <div class="x-param-cell"><b>W</b><span data-i18n="x.ledPower"></span></div>
+      </div>
+      <p class="x-param-note" data-i18n="x.ledParamNote"></p>
+      <div class="x-badges"><span class="x-badge">2835</span><span class="x-badge">PCT</span>
+        <span class="x-badge">BMTC</span><span class="x-badge accent" data-i18n="x.ledBadge"></span></div>
+    </div>
+    <div class="x-sechead">
+      <p class="x-kicker" data-i18n="x.catLabel"></p>
+      <h3 class="x-h3" data-i18n="x.ledCatTitle"></h3>
+      <p class="x-sub" data-i18n="x.ledCatLead"></p>
+    </div>
+    <div class="x-tabs" id="ledTabs"></div>
+    <div class="x-grid" id="ledGrid"></div>
+    <div class="x-sechead">
+      <p class="x-kicker" data-i18n="x.appLabel"></p>
+      <h3 class="x-h3" data-i18n="x.ledAppTitle"></h3>
+    </div>
+    <div class="x-apps" id="ledApps"></div>
+    <div class="x-rfq" id="ledRfq"></div>
+    <p class="x-note" id="ledNote"></p>
+    <p class="x-note small" id="ledSource"></p>
+    <p class="x-note small" id="ledPrice"></p>
+  </div>
+</section>
+
+<!-- ================= V3.9 · 家居寝具（独立业务线） ================= -->
+<section id="bedding" data-view="products" data-pane="bedding" class="x-sec zone-story">
+  <div class="x-hero x-hero-warm">
+    <div class="container">
+      <p class="x-eyebrow" id="bedEyebrow"></p>
+      <h2 id="bedTitle"></h2>
+      <p class="x-lead" id="bedLead"></p>
+      <button type="button" class="x-btn" data-rfq="bedding" id="bedCta"></button>
+      <div class="x-supplier"><b id="bedSupplierName"></b><span id="bedSupplierRole"></span><span id="bedSupplierAddr"></span></div>
+    </div>
+  </div>
+  <div class="container x-body">
+    <div id="bedSpecs" class="x-specs-anchor">
+      <p class="x-kicker" data-i18n="specs.bedTitle"></p>
+      <div class="x-param-strip">
+        <div class="x-param-cell"><b>cm</b><span data-i18n="x.bedSize"></span></div>
+        <div class="x-param-cell"><b>kg</b><span data-i18n="x.bedWeight"></span></div>
+        <div class="x-param-cell"><b>TPE</b><span data-i18n="x.bedMat"></span></div>
+        <div class="x-param-cell"><b>OEM</b><span data-i18n="x.bedOem"></span></div>
+      </div>
+      <p class="x-param-note" data-i18n="x.bedParamNote"></p>
+      <div class="x-badges"><span class="x-badge">Latex</span><span class="x-badge">Gel</span>
+        <span class="x-badge">TPE</span><span class="x-badge accent" data-i18n="x.bedBadge"></span></div>
+    </div>
+    <div class="x-sechead">
+      <p class="x-kicker" data-i18n="x.catLabel"></p>
+      <h3 class="x-h3" data-i18n="x.bedCatTitle"></h3>
+      <p class="x-sub" data-i18n="x.bedCatLead"></p>
+    </div>
+    <div class="x-tabs" id="bedTabs"></div>
+    <div class="x-grid" id="bedGrid"></div>
+    <div class="x-sechead">
+      <p class="x-kicker" data-i18n="x.appLabel"></p>
+      <h3 class="x-h3" data-i18n="x.bedAppTitle"></h3>
+    </div>
+    <div class="x-apps" id="bedApps"></div>
+    <div class="x-rfq" id="bedRfq"></div>
+    <p class="x-note" id="bedNote"></p>
+    <p class="x-note small" id="bedSource"></p>
+    <p class="x-note small" id="bedPrice"></p>
   </div>
 </section>
 

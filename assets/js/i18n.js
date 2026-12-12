@@ -832,33 +832,39 @@ const I18N = {
   var V = {
     zh: {
       intro: {
-        label: '关于昭盛元', title: '一家公司，三条业务线',
-        lead: '九江昭盛元科技有限公司位于江西省九江市修水县，从事供应链管理服务、货物与技术进出口及进出口代理。我们从产地与合作生产企业选品、验货、集货，以本公司名义完成出口交付；茶叶、景德镇瓷器与流体设备各自独立成板块，客户按品类对接，不必在一页里翻找。',
+        label: '关于昭盛元', title: '一家公司，五条业务线',
+        lead: '九江昭盛元科技有限公司位于江西省九江市修水县，从事供应链管理服务、货物与技术进出口及进出口代理。我们从产地与合作生产企业选品、验货、集货，以本公司名义完成出口交付；茶叶、景德镇瓷器、流体设备、LED 灯珠与家居寝具各自独立成板块，客户按品类对接，不必在一页里翻找。',
         laneTea: '茶叶', laneTeaD: '宁红茶、双井绿茶、庐山云雾，以及袋泡茶、果茶、花草茶等可定制品类。',
         lanePorc: '景德镇瓷器', lanePorcD: '咖啡器、茶器、成套餐具与艺术瓷，按器型、头数与工艺谱系选型。',
         laneMach: '流体设备', laneMachD: '消防、排污、离心、多级与供水机组等系列，按工况参数选型报价。',
+        laneLed: 'LED 灯珠', laneLedD: '2835 等系列，按型号、亮度档、色温 / 显指、电压与芯片尺寸选型。',
+        laneBed: '家居寝具', laneBedD: '乳胶枕、凝胶枕、亲水棉、TPE 与乳胶床垫，按材质与规格选型。',
         go: '查看产品 →', more: '了解公司资质与合作方式 →'
       },
       pane: { label: '选择品类', tea: '茶叶', porc: '景德镇瓷器', mach: '流体设备' }
     },
     en: {
       intro: {
-        label: 'About Zhaoshengyuan', title: 'One company, three product lines',
-        lead: 'Jiujiang Zhaoshengyuan Technology Co., Ltd. is based in Xiushui, Jiujiang, Jiangxi. We provide supply-chain management, import/export of goods and technology, and export agency services. We select, inspect and consolidate goods at source and deliver under our own name. Tea, Jingdezhen porcelain and fluid equipment are kept as separate sections so buyers can go straight to the category they need.',
+        label: 'About Zhaoshengyuan', title: 'One company, five product lines',
+        lead: 'Jiujiang Zhaoshengyuan Technology Co., Ltd. is based in Xiushui, Jiujiang, Jiangxi. We provide supply-chain management, import/export of goods and technology, and export agency services. We select, inspect and consolidate goods at source and deliver under our own name. Tea, Jingdezhen porcelain, fluid equipment, LED components and home & bedding are kept as separate sections so buyers can go straight to the category they need.',
         laneTea: 'Tea', laneTeaD: 'Ninghong black tea, Shuangjing and Lushan green teas, plus teabags, fruit teas and herbal blends to specification.',
         lanePorc: 'Jingdezhen Porcelain', lanePorcD: 'Coffee ware, tea ware, dinner services and art porcelain, selected by shape, set size and craft tradition.',
         laneMach: 'Fluid Equipment', laneMachD: 'Fire, drainage, centrifugal, multistage and water-supply series, specified by duty conditions.',
+        laneLed: 'LED Components', laneLedD: '2835 and related series, selected by part number, flux bin, CCT/Ra, voltage and chip size.',
+        laneBed: 'Home & Bedding', laneBedD: 'Latex, gel, hydrophilic cotton, TPE and latex mattresses, selected by material and size.',
         go: 'View products →', more: 'Company credentials & cooperation →'
       },
       pane: { label: 'Choose a category', tea: 'Tea', porc: 'Jingdezhen Porcelain', mach: 'Fluid Equipment' }
     },
     ru: {
       intro: {
-        label: 'О компании Чжаошэнъюань', title: 'Одна компания — три направления',
-        lead: 'Компания «Цзюцзян Чжаошэнъюань Технологии» работает в уезде Сюшуй (Цзюцзян, провинция Цзянси): управление цепочками поставок, импорт и экспорт товаров и технологий, агентское сопровождение ВЭД. Мы отбираем, проверяем и консолидируем продукцию у производителей и отгружаем её от своего имени. Чай, цзиндэчжэньский фарфор и насосное оборудование выделены в отдельные разделы — покупатель сразу попадает в нужную категорию.',
+        label: 'О компании Чжаошэнъюань', title: 'Одна компания — пять направлений',
+        lead: 'Компания «Цзюцзян Чжаошэнъюань Технологии» работает в уезде Сюшуй (Цзюцзян, провинция Цзянси): управление цепочками поставок, импорт и экспорт товаров и технологий, агентское сопровождение ВЭД. Мы отбираем, проверяем и консолидируем продукцию у производителей и отгружаем её от своего имени. Чай, цзиндэчжэньский фарфор, насосное оборудование, LED-компоненты и товары для дома выделены в отдельные разделы — покупатель сразу попадает в нужную категорию.',
         laneTea: 'Чай', laneTeaD: 'Красный чай Нинхун, зелёные чаи Шуанцзин и Лушань, а также пакетированный чай, фруктовые и травяные смеси на заказ.',
         lanePorc: 'Цзиндэчжэньский фарфор', lanePorcD: 'Кофейная и чайная посуда, столовые сервизы и художественный фарфор — подбор по форме, числу предметов и технологии росписи.',
         laneMach: 'Насосное оборудование', laneMachD: 'Пожарные, дренажные, центробежные, многоступенчатые насосы и станции водоснабжения — подбор по параметрам режима.',
+        laneLed: 'LED-компоненты', laneLedD: 'Серии 2835 и др.: подбор по номеру, бину потока, CCT/Ra, напряжению и размеру чипа.',
+        laneBed: 'Товары для дома', laneBedD: 'Латексные, гелевые подушки, гидрофильный хлопок, TPE и латексные матрасы.',
         go: 'Смотреть продукцию →', more: 'Реквизиты и условия сотрудничества →'
       },
       pane: { label: 'Выберите категорию', tea: 'Чай', porc: 'Цзиндэчжэньский фарфор', mach: 'Насосное оборудование' }
@@ -905,3 +911,111 @@ const I18N = {
   }
 })();
 /* V3.3 PROD COPY END */
+
+
+/* ============================================================
+   V3.9 · 新增两条业务线的界面文字（中 / 英 / 俄 100% 本地化）
+   例外保持原样：LED、2835、PCT、BMTC、CCT、Ra、lm、V、W、TPE、
+   OEM、ISO 9001、EAC、Q / H / P / DN、型号代号、品牌专有名词。
+   ============================================================ */
+;(function () {
+  var A = {
+    zh: {
+      drop: { moreLabel:'更多业务线', ledTitle:'LED 灯珠 · 光电元件',
+              ledDesc:'2835 系列 · 按型号与色区选型', bedTitle:'家居寝具',
+              bedDesc:'乳胶枕 · 凝胶枕 · TPE · 床垫',
+              ledSpecs:'灯珠参数与规格书', bedSpecs:'尺寸与材质规格' },
+      pane: { led:'LED 灯珠', bed:'家居寝具' },
+      rfq: { chLed:'LED 灯珠 / 光电元件', chBedding:'家居寝具',
+             ledPartNo:'型号 / 料号', ledFlux:'亮度档 / lm', ledCCT:'色温 / 显指',
+             ledVolt:'电压 / 功率', ledDatasheet:'需要规格书',
+             bedMaterial:'材质系列', bedSize:'尺寸 / cm', bedCover:'面料 / 布套要求',
+             bedSample:'样品数量', bedPacking:'需要定制包装' },
+      search: { gLed:'LED 灯珠 / 光电元件', gBedding:'家居寝具' },
+      specs: { ledTitle:'灯珠参数与规格书', bedTitle:'尺寸与材质规格' },
+      x: {
+        allGroup:'全部系列', quote:'获取报价', empty:'该系列正在整理资料',
+        catLabel:'产品目录', appLabel:'应用领域',
+        ledFlux:'亮度档', ledCct:'色温 / 显指', ledVolt:'电压', ledPower:'功率',
+        ledParamNote:'亮度、色温、电压、芯片尺寸与功率均取自供货方规格表；逐型号数据表可按型号索取。',
+        ledBadge:'按型号选型',
+        ledCatTitle:'先按封装与电压系列找，再按型号核参数',
+        ledCatLead:'一级按 2835 封装、电压与功率分组，卡片正面直接列出亮度档、色温 / 显指、电压、芯片尺寸与功率。型号可点上方搜索框直接检索。',
+        ledAppTitle:'典型应用（取自 BMTC 规格书）',
+        bedSize:'产品尺寸', bedWeight:'克重', bedMat:'材质 / 系列', bedOem:'定制与 OEM',
+        bedParamNote:'尺寸、克重、面料与型号取自供货图册；缺失字段按原样留空，不作推测补全。',
+        bedBadge:'按材质选型',
+        bedCatTitle:'先按材质系列找，再按尺寸核规格',
+        bedCatLead:'一级按乳胶、凝胶 / 零压、亲水棉、TPE 与床垫分组，卡片正面给尺寸、克重、面料与型号。',
+        bedAppTitle:'适用场景'
+      }
+    },
+    en: {
+      drop: { moreLabel:'More categories', ledTitle:'LED Components',
+              ledDesc:'2835 series · by part number & bin', bedTitle:'Home & Bedding',
+              bedDesc:'Latex · gel · TPE · mattresses',
+              ledSpecs:'Parameters & datasheets', bedSpecs:'Sizes & materials' },
+      pane: { led:'LED Components', bed:'Home & Bedding' },
+      rfq: { chLed:'LED Components', chBedding:'Home & Bedding',
+             ledPartNo:'Part number', ledFlux:'Flux bin / lm', ledCCT:'CCT / Ra',
+             ledVolt:'Voltage / power', ledDatasheet:'Datasheet required',
+             bedMaterial:'Material series', bedSize:'Size / cm', bedCover:'Cover / fabric requirement',
+             bedSample:'Sample quantity', bedPacking:'Custom packaging required' },
+      search: { gLed:'LED Components', gBedding:'Home & Bedding' },
+      specs: { ledTitle:'LED Parameters & Datasheets', bedTitle:'Sizes & Materials' },
+      x: {
+        allGroup:'All series', quote:'Get a quote', empty:'This series is being organised',
+        catLabel:'Product catalogue', appLabel:'Applications',
+        ledFlux:'Flux bin', ledCct:'CCT / Ra', ledVolt:'Voltage', ledPower:'Power',
+        ledParamNote:'Flux, CCT, voltage, chip size and power are taken from the supplier specification sheets. Per-part-number datasheets are available on request.',
+        ledBadge:'By part number',
+        ledCatTitle:'Find by package and voltage series, then check the part number',
+        ledCatLead:'Groups follow the 2835 package, voltage and power. Each card lists flux bin, CCT/Ra, voltage, chip size and power. Use the search box above to look up a part number directly.',
+        ledAppTitle:'Typical applications (from the BMTC datasheet)',
+        bedSize:'Size', bedWeight:'Weight', bedMat:'Material / series', bedOem:'Custom & OEM',
+        bedParamNote:'Sizes, weights, covers and part numbers come from the supplier catalogue; missing fields are left blank as in the source.',
+        bedBadge:'By material',
+        bedCatTitle:'Find by material series, then check the size',
+        bedCatLead:'Groups follow latex, gel / zero-pressure, hydrophilic cotton, TPE and mattresses. Each card lists size, weight, cover and part number.',
+        bedAppTitle:'Applications'
+      }
+    },
+    ru: {
+      drop: { moreLabel:'Другие категории', ledTitle:'LED-компоненты',
+              ledDesc:'Серии 2835 · подбор по номеру и бину', bedTitle:'Товары для дома',
+              bedDesc:'Латекс · гель · TPE · матрасы',
+              ledSpecs:'Параметры и спецификации', bedSpecs:'Размеры и материалы' },
+      pane: { led:'LED-компоненты', bed:'Товары для дома' },
+      rfq: { chLed:'LED-компоненты', chBedding:'Товары для дома',
+             ledPartNo:'Номер / артикул', ledFlux:'Бин потока / lm', ledCCT:'CCT / Ra',
+             ledVolt:'Напряжение / мощность', ledDatasheet:'Нужна спецификация',
+             bedMaterial:'Серия материала', bedSize:'Размер / см', bedCover:'Ткань / чехол',
+             bedSample:'Количество образцов', bedPacking:'Нужна индивидуальная упаковка' },
+      search: { gLed:'LED-компоненты', gBedding:'Товары для дома' },
+      specs: { ledTitle:'Параметры и спецификации LED', bedTitle:'Размеры и материалы' },
+      x: {
+        allGroup:'Все серии', quote:'Получить предложение', empty:'Серия в процессе подготовки',
+        catLabel:'Каталог', appLabel:'Применение',
+        ledFlux:'Бин потока', ledCct:'CCT / Ra', ledVolt:'Напряжение', ledPower:'Мощность',
+        ledParamNote:'Поток, CCT, напряжение, размер чипа и мощность взяты из спецификаций поставщика. Спецификации по номерам предоставляются по запросу.',
+        ledBadge:'По номеру',
+        ledCatTitle:'Выберите корпус и напряжение, затем проверьте номер',
+        ledCatLead:'Группы соответствуют корпусу 2835, напряжению и мощности. В карточке указаны бин потока, CCT/Ra, напряжение, размер чипа и мощность. Номер можно найти через поиск.',
+        ledAppTitle:'Типичное применение (по спецификации BMTC)',
+        bedSize:'Размер', bedWeight:'Вес', bedMat:'Материал / серия', bedOem:'Индивидуальный заказ и OEM',
+        bedParamNote:'Размеры, вес, ткани и номера взяты из каталога поставщика; отсутствующие поля оставлены пустыми.',
+        bedBadge:'По материалу',
+        bedCatTitle:'Выберите материал, затем проверьте размер',
+        bedCatLead:'Группы: латекс, гель, гидрофильный хлопок, TPE и матрасы. В карточке указаны размер, вес, ткань и номер.',
+        bedAppTitle:'Сферы применения'
+      }
+    }
+  };
+  LANGS.forEach(function (l) {
+    var d = I18N[l], a = A[l];
+    Object.keys(a).forEach(function (k) {
+      if (!d[k] || typeof d[k] !== 'object') d[k] = {};
+      Object.keys(a[k]).forEach(function (q) { d[k][q] = a[k][q]; });
+    });
+  });
+})();

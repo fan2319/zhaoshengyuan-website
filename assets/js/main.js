@@ -27,6 +27,9 @@
   var PROD = null;   // data/products.json
   var MACH = null;   // data/machinery.json —— 独立业务线，不与茶叶数据混用
   var PORC = null;   // data/porcelain.json —— 景德镇瓷器，第三条独立业务线
+  var LED = null;    // data/led.json —— LED 灯珠 / 光电元件，第四条独立业务线
+  var BED = null;    // data/bedding.json —— 家居寝具，第五条独立业务线
+  var xGroup = { led: 'all', bedding: 'all' };
   var mFilter = 'all'; var machOpen = {};
   var pGroup = 'all'; var pCraft = 'all'; var pOpen = {};
   var filterCat = 'all';
@@ -82,6 +85,81 @@
   function getKey(obj, path) {
     if (!obj) return null;
     return path.split('.').reduce(function (o, k) { return (o == null) ? null : o[k]; }, obj);
+  }
+
+
+  /* ============================================================
+     V3.9 · 通用业务线渲染（LED 灯珠 / 家居寝具）
+     两个板块共用一套逻辑与一套 CSS，数据各自独立，不与茶叶/瓷器/泵业混用。
+     ============================================================ */
+  var XCFG = {
+    led:     { prefix:'led', pane:'led',     anchor:'#led' },
+    bedding: { prefix:'bed', pane:'bedding', anchor:'#bedding' }
+  };
+  function xData(k) { return k === 'led' ? LED : BED; }
+  function renderCategory(kind, D) {
+    var c = XCFG[kind], P = c.prefix;
+    var hero = (D && D.hero) || {}, sup = (D && D.supplier) || {};
+    var $e = function(id){ return document.getElementById(P + id); };
+    if ($e('Eyebrow')) $e('Eyebrow').textContent = t(hero.eyebrow, cur);
+    if ($e('Title'))   $e('Title').textContent   = t(hero.title, cur);
+    if ($e('Lead'))    $e('Lead').textContent    = t(hero.lead, cur);
+    if ($e('Cta'))     $e('Cta').textContent     = t(hero.cta, cur) || ti('rfq.chLed');
+    if ($e('SupplierName')) $e('SupplierName').textContent = t(sup.name, cur);
+    if ($e('SupplierRole')) $e('SupplierRole').textContent = t(sup.role, cur);
+    if ($e('SupplierAddr')) $e('SupplierAddr').textContent = t(sup.addr, cur);
+    if ($e('Note'))   $e('Note').textContent   = t(D && D.note, cur);
+    if ($e('Source')) $e('Source').textContent = t(D && D.sourceNote, cur);
+    if ($e('Price'))  $e('Price').textContent  = t(D && D.pricePolicy, cur);
+
+    var groups = (D && D.groups) || [], items = ((D && D.items) || [])
+      .filter(function (x) { return x.published !== false; });
+    /* 分组筛选条 */
+    var tabs = $('#' + P + 'Tabs');
+    if (tabs) {
+      tabs.innerHTML = '<button type="button" data-xg="all" class="x-tab' +
+        (xGroup[kind] === 'all' ? ' on' : '') + '">' + esc(ti('x.allGroup')) + '</button>' +
+        groups.map(function (g) {
+          return '<button type="button" data-xg="' + esc(g.key) + '" class="x-tab' +
+            (xGroup[kind] === g.key ? ' on' : '') + '">' + esc(t(g.label, cur)) + '</button>';
+        }).join('');
+      $$('#' + P + 'Tabs .x-tab').forEach(function (b) {
+        b.onclick = function () { xGroup[kind] = b.getAttribute('data-xg'); renderCategory(kind, D); };
+      });
+    }
+    /* 卡片：关键参数直接放正面，与导航参数锚点、RFQ 字段三者同源 */
+    var grid = $('#' + P + 'Grid');
+    if (grid) {
+      var show = xGroup[kind] === 'all' ? items :
+        items.filter(function (x) { return x.group === xGroup[kind]; });
+      grid.innerHTML = show.map(function (x) {
+        var sp = (x.specs || []).slice(0, 4).map(function (s) {
+          return '<div class="x-spec"><span>' + esc(t(s.k, cur)) + '</span><b>' + esc(t(s.v, cur)) + '</b></div>';
+        }).join('');
+        return '<article class="x-card">' +
+          '<div class="x-card-top">' + (x.code ? '<span class="x-code">' + esc(x.code) + '</span>' : '') +
+          (x.image ? '<img src="' + esc(x.image) + '" alt="" loading="lazy" onerror="this.style.display=\'none\'">' : '') + '</div>' +
+          '<div class="x-card-body"><h4>' + esc(t(x.name, cur)) + '</h4>' +
+          '<p class="x-card-sub">' + esc(t(x.subtitle, cur)) + '</p>' +
+          '<div class="x-specs">' + (sp || '<div class="x-spec"><span>—</span><b>—</b></div>') + '</div>' +
+          (x.note ? '<p class="x-card-note">' + esc(t(x.note, cur)) + '</p>' : '') +
+          '<button type="button" class="x-quote" data-rfq="' + kind + '" data-rfq-id="' + esc(x.id) + '">' +
+          esc(ti('x.quote')) + '</button></div></article>';
+      }).join('') || '<div class="x-empty">' + esc(ti('x.empty')) + '</div>';
+    }
+    /* 应用场景 */
+    var apps = $('#' + P + 'Apps');
+    if (apps) apps.innerHTML = ((D && D.applications) || []).map(function (a) {
+      return '<div class="x-app"><h4>' + esc(t(a.title, cur)) + '</h4><p>' + esc(t(a.text, cur)) + '</p></div>';
+    }).join('');
+    /* 板块底部 RFQ 条 */
+    var rfq = $('#' + P + 'Rfq');
+    if (rfq) {
+      var r = (D && D.rfq) || {};
+      rfq.innerHTML = '<div><p class="x-kicker">' + esc(ti('specs.' + (kind === 'led' ? 'ledTitle' : 'bedTitle'))) +
+        '</p><h3>' + esc(t(r.title, cur)) + '</h3></div>' +
+        '<button type="button" class="x-btn sm" data-rfq="' + kind + '">' + esc(t(r.btn, cur) || ti('x.quote')) + '</button>';
+    }
   }
 
   /* ============================================================
@@ -160,6 +238,8 @@
     renderProducts();
     renderPorcelain();
     renderMachinery();
+    renderCategory('led', LED);
+    renderCategory('bedding', BED);
   }
 
   /* ============================================================
@@ -978,8 +1058,10 @@
   var FROM_TXT = {
     zh: '来源', en: 'From', ru: 'Источник'
   };
-  var CAT_TXT_KEY = { tea: 'rfq.chTea', porcelain: 'rfq.chPorc', machinery: 'rfq.chMach', general: 'rfq.chOther' };
-  var GOTO = { tea: '#products', porcelain: '#porcelain', machinery: '#industrial', general: '#contact' };
+  var CAT_TXT_KEY = { tea: 'rfq.chTea', porcelain: 'rfq.chPorc', machinery: 'rfq.chMach',
+                      led: 'rfq.chLed', bedding: 'rfq.chBedding', general: 'rfq.chOther' };
+  var GOTO = { tea: '#products', porcelain: '#porcelain', machinery: '#industrial',
+                 led: '#led', bedding: '#bedding', general: '#contact' };
 
   function ti(key) { var v = getKey(I18N[cur], key); return v == null ? key : v; }
   function curLang() { return cur; }
@@ -1074,6 +1156,12 @@
     if (MACH && MACH.series) MACH.series.forEach(function (p) {
       if (p.published !== false) v3AddIndex('machinery', p.id, p, 'name', 'code');
     });
+    if (LED && LED.items) LED.items.forEach(function (p) {
+      if (p.published !== false) v3AddIndex('led', p.id, p, 'name', 'code');
+    });
+    if (BED && BED.items) BED.items.forEach(function (p) {
+      if (p.published !== false) v3AddIndex('bedding', p.id, p, 'name', 'code');
+    });
     if (V3_READY && $('#gsearchPanel') && !$('#gsearchPanel').hidden) v3RenderSearch();
   }
 
@@ -1082,6 +1170,10 @@
       applyNavFilter('tea', item.obj.subcategory || 'all'); v3Go('#products');
     } else if (item.cat === 'porcelain') {
       applyPorcGroup(item.obj.group || 'all'); v3Go('#porcelain');
+    } else if (item.cat === 'led') {
+      xGroup.led = item.obj.group || 'all'; renderCategory('led', LED); v3Go('#led');
+    } else if (item.cat === 'bedding') {
+      xGroup.bedding = item.obj.group || 'all'; renderCategory('bedding', BED); v3Go('#bedding');
     } else {
       mFilter = item.obj.group || 'all'; renderMachinery(); v3Go('#industrial');
     }
@@ -1106,7 +1198,7 @@
              '<button type="button" id="gsQuote">' + esc(G.noResultCta) + '</button></div>';
     } else {
       html = '<div class="gs-count">' + hits.length + ' ' + esc(G.count) + '</div>';
-      ['tea', 'porcelain', 'machinery'].forEach(function (c) {
+      ['tea', 'porcelain', 'machinery', 'led', 'bedding'].forEach(function (c) {
         var rows = hits.filter(function (x) { return x.cat === c; });
         if (!rows.length) return;
         html += '<div class="gs-group">' + esc(G['g' + c.charAt(0).toUpperCase() + c.slice(1)] ||
@@ -1154,7 +1246,8 @@
     return PREFILL[cur] + n + m;
   }
   function v3DefaultCtx(cat) {
-    var nameMap = { tea: 'rfq.chTea', porcelain: 'rfq.chPorc', machinery: 'rfq.chMach', general: 'rfq.chOther' };
+    var nameMap = { tea: 'rfq.chTea', porcelain: 'rfq.chPorc', machinery: 'rfq.chMach',
+                    led: 'rfq.chLed', bedding: 'rfq.chBedding', general: 'rfq.chOther' };
     return { cat: cat || 'general', id: '', name: ti(nameMap[cat] || nameMap.general),
              model: '', image: '', source: 'nav' };
   }
@@ -1164,6 +1257,8 @@
     if (!id) return v3DefaultCtx(cat === 'mach' ? 'machinery' : cat);
     var pool = cat === 'tea' ? (PROD && PROD.products || [])
              : cat === 'porcelain' ? (PORC && PORC.items || [])
+             : cat === 'led' ? (LED && LED.items || [])
+             : cat === 'bedding' ? (BED && BED.items || [])
              : (MACH && MACH.series || []);
     var o = pool.filter(function (x) { return String(x.id) === String(id); })[0];
     if (!o) return v3DefaultCtx(cat);
@@ -1366,6 +1461,20 @@
       { n: 'medium', l: 'rfq.machMedium', ph: '' },
       { n: 'datasheet', l: 'rfq.machDatasheet', type: 'select', opts: ['rfq.packYes', 'rfq.packNo'] }
     ],
+    led: [
+      { n: 'partno', l: 'rfq.ledPartNo', ph: 'MK8PM-GK' },
+      { n: 'flux', l: 'rfq.ledFlux', ph: 'lm / 亮度档' },
+      { n: 'cct', l: 'rfq.ledCCT', ph: 'CCT / Ra' },
+      { n: 'voltage', l: 'rfq.ledVolt', ph: '3V / 6V / 9V / 18V / 36V' },
+      { n: 'datasheet', l: 'rfq.ledDatasheet', type: 'select', opts: ['rfq.packYes', 'rfq.packNo'] }
+    ],
+    bedding: [
+      { n: 'material', l: 'rfq.bedMaterial', ph: '' },
+      { n: 'size', l: 'rfq.bedSize', ph: 'cm' },
+      { n: 'cover', l: 'rfq.bedCover', ph: '' },
+      { n: 'sample', l: 'rfq.bedSample', ph: '' },
+      { n: 'packing', l: 'rfq.bedPacking', type: 'select', opts: ['rfq.packYes', 'rfq.packNo'] }
+    ],
     general: []
   };
 
@@ -1378,6 +1487,8 @@
     var f = DYN_FIELDS[V3_CAT] || [];
     if (title) title.textContent = V3_CAT === 'machinery' ? ti('specs.machTitle')
                                  : V3_CAT === 'porcelain' ? ti('specs.porcTitle')
+                                 : V3_CAT === 'led' ? ti('specs.ledTitle')
+                                 : V3_CAT === 'bedding' ? ti('specs.bedTitle')
                                  : ti('rfq.chTea');
     if (!f.length) { box.innerHTML = ''; if (title) title.hidden = true; return; }
     if (title) title.hidden = false;
@@ -1418,7 +1529,7 @@
     var box = $('#rfqChooser'); if (!box) return;
     box.innerHTML = '<p class="rfq-sect">' + esc(ti('rfq.chTitle')) + '</p>' +
       '<div class="rfq-chlist">' +
-      ['tea', 'porcelain', 'machinery', 'general'].map(function (k) {
+      ['tea', 'porcelain', 'machinery', 'led', 'bedding', 'general'].map(function (k) {
         return '<button type="button" data-ch="' + k + '">' + esc(ti(CAT_TXT_KEY[k])) + '</button>';
       }).join('') + '</div>';
     $$('#rfqChooser [data-ch]').forEach(function (b) {
@@ -1838,6 +1949,8 @@
     if (url.indexOf('products.json') > -1 && window.__ZSY_PROD__) return Promise.resolve(window.__ZSY_PROD__);
     if (url.indexOf('machinery.json') > -1 && window.__ZSY_MACH__) return Promise.resolve(window.__ZSY_MACH__);
     if (url.indexOf('porcelain.json') > -1 && window.__ZSY_PORC__) return Promise.resolve(window.__ZSY_PORC__);
+    if (url.indexOf('led.json') > -1 && window.__ZSY_LED__) return Promise.resolve(window.__ZSY_LED__);
+    if (url.indexOf('bedding.json') > -1 && window.__ZSY_BED__) return Promise.resolve(window.__ZSY_BED__);
     return fetch(url, { cache: 'no-store' }).then(function (r) {
       if (!r.ok) throw new Error(url + ' ' + r.status);
       return r.json();
@@ -1849,11 +1962,13 @@
      用法：iframe.contentWindow.ZSY.setData(siteObj, prodObj, 'zh')
      ============================================================ */
   window.ZSY = {
-    setData: function (site, prod, lang, mach, porc) {
+    setData: function (site, prod, lang, mach, porc, led, bed) {
       if (site) SITE = site;
       if (prod) PROD = prod;
       if (mach) MACH = mach;
       if (porc) PORC = porc;
+      if (led) LED = led;
+      if (bed) BED = bed;
       if (lang && LANGS.indexOf(lang) > -1) cur = lang;
       setLang(cur, true);
     },
@@ -1872,7 +1987,9 @@
       loadJSON('data/site.json').catch(function (e) { console.warn(e); return null; }),
       loadJSON('data/products.json').catch(function (e) { console.warn(e); return null; }),
       loadJSON('data/machinery.json').catch(function (e) { console.warn(e); return null; }),
-      loadJSON('data/porcelain.json').catch(function (e) { console.warn(e); return null; })
+      loadJSON('data/porcelain.json').catch(function (e) { console.warn(e); return null; }),
+      loadJSON('data/led.json').catch(function (e) { console.warn(e); return null; }),
+      loadJSON('data/bedding.json').catch(function (e) { console.warn(e); return null; })
     ]).then(function (res) {
       SITE = res[0] || {};
       /* V3.5: 后台编辑的品牌源流文案覆盖 i18n.js 默认字典 */
@@ -1889,6 +2006,8 @@
       PROD = res[1] || { categories: [], products: [] };
       MACH = res[2] || null;
       PORC = res[3] || null;
+      LED = res[4] || null;
+      BED = res[5] || null;
       setLang(cur, true);
       v3BuildIndex();
       initReveal();
@@ -1917,7 +2036,7 @@
   function $qa(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
 
   var VIEWS = ['home', 'products', 'heritage', 'about', 'capability', 'contact'];
-  var PANES = ['tea', 'porcelain', 'machinery'];
+  var PANES = ['tea', 'porcelain', 'machinery', 'led', 'bedding'];
 
   /* 旧锚点 → [视图, pane, 视图内定位锚点] */
   var LEGACY = {
@@ -1933,6 +2052,10 @@
     pCatalogue:  ['products', 'porcelain', 'pCatalogue'],
     pCompliance: ['products', 'porcelain', 'pCompliance'],
     industrial:  ['products', 'machinery', ''],
+    led:         ['products', 'led', ''],
+    ledSpecs:    ['products', 'led', 'ledSpecs'],
+    bedding:     ['products', 'bedding', ''],
+    bedSpecs:    ['products', 'bedding', 'bedSpecs'],
     mSpecs:      ['products', 'machinery', 'mSpecs'],
     machSeries:  ['products', 'machinery', 'machSeries'],
     machCerts:   ['products', 'machinery', 'machCerts'],

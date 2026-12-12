@@ -1,0 +1,6182 @@
+{
+  "supplier": {
+    "name": {
+      "zh": "深圳市蓝锦光电有限公司",
+      "en": "Shenzhen Lanjin Optoelectronics Co., Ltd.",
+      "ru": "Shenzhen Lanjin Optoelectronics Co., Ltd."
+    },
+    "role": {
+      "zh": "LED 灯珠合作供货方 / 报价表出具方",
+      "en": "LED component supply partner / quotation issuer",
+      "ru": "Партнёр по поставке LED-компонентов"
+    },
+    "addr": {
+      "zh": "深圳市宝安区志翔大厦 423",
+      "en": "Zhixiang Building 423, Bao'an District, Shenzhen",
+      "ru": "Шэньчжэнь, р-н Баоань, Чжисян 423"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "zh": "LED 灯珠 · 光电元件",
+      "en": "LED COMPONENTS",
+      "ru": "СВЕТОДИОДЫ"
+    },
+    "title": {
+      "zh": "按型号、亮度与色区选型",
+      "en": "Selected by part number, flux and bin",
+      "ru": "Подбор по номеру, потоку и бину"
+    },
+    "lead": {
+      "zh": "型号、亮度档、色温 / 显指、电压、芯片尺寸与功率均取自供货方规格表与报价表；价格不公开，按询价确认。",
+      "en": "Part numbers, luminous-flux bins, CCT/CRI, voltage, chip size and power are taken from the supplier specification and quotation sheets. Prices are not published; confirmed upon inquiry.",
+      "ru": "Номера, бины светового потока, CCT/Ra, напряжение, размер чипа и мощность взяты из спецификаций поставщика. Цены не публикуются; подтверждаются по запросу."
+    },
+    "cta": {
+      "zh": "按型号发送询价",
+      "en": "Send an inquiry by part number",
+      "ru": "Отправить запрос по номеру"
+    }
+  },
+  "groups": [
+    {
+      "key": "g3v02",
+      "label": {
+        "zh": "2835 3V 0.2W 大小支架",
+        "en": "2835 3V 0.2W",
+        "ru": "2835 3В 0,2 Вт"
+      }
+    },
+    {
+      "key": "g3v05",
+      "label": {
+        "zh": "PCT 2835 3V 0.5W 大小支架",
+        "en": "PCT 2835 3V 0.5W",
+        "ru": "PCT 2835 3В 0,5 Вт"
+      }
+    },
+    {
+      "key": "g3v05h",
+      "label": {
+        "zh": "2835 3V 0.5W 大小支架（高亮）",
+        "en": "2835 3V 0.5W High-lumen",
+        "ru": "2835 3В 0,5 Вт High-lumen"
+      }
+    },
+    {
+      "key": "g6v1",
+      "label": {
+        "zh": "2835 6V 1W 对等支架",
+        "en": "2835 6V 1W",
+        "ru": "2835 6В 1 Вт"
+      }
+    },
+    {
+      "key": "g6v1h",
+      "label": {
+        "zh": "2835 6V 1W 对等支架（高亮）",
+        "en": "2835 6V 1W High-lumen",
+        "ru": "2835 6В 1 Вт High-lumen"
+      }
+    },
+    {
+      "key": "g9v1",
+      "label": {
+        "zh": "2835 9V 1W 大小支架",
+        "en": "2835 9V 1W",
+        "ru": "2835 9В 1 Вт"
+      }
+    },
+    {
+      "key": "g9v1r",
+      "label": {
+        "zh": "2835 9V 1W 大小支架（圆杯）",
+        "en": "2835 9V 1W Round cup",
+        "ru": "2835 9В 1 Вт Круглый"
+      }
+    },
+    {
+      "key": "g9v05r",
+      "label": {
+        "zh": "2835 9V 0.5W 大小支架（圆杯）",
+        "en": "2835 9V 0.5W Round cup",
+        "ru": "2835 9В 0,5 Вт Круглый"
+      }
+    },
+    {
+      "key": "g12v1",
+      "label": {
+        "zh": "2835 12V 1W 大小支架（圆杯）",
+        "en": "2835 12V 1W Round cup",
+        "ru": "2835 12В 1 Вт Круглый"
+      }
+    },
+    {
+      "key": "g18v05",
+      "label": {
+        "zh": "2835 18V 0.5W 大小支架",
+        "en": "2835 18V 0.5W",
+        "ru": "2835 18В 0,5 Вт"
+      }
+    },
+    {
+      "key": "g18v1",
+      "label": {
+        "zh": "2835 18V 1W 对等支架",
+        "en": "2835 18V 1W",
+        "ru": "2835 18В 1 Вт"
+      }
+    },
+    {
+      "key": "g36v1",
+      "label": {
+        "zh": "2835 36V 1W 对等支架",
+        "en": "2835 36V 1W",
+        "ru": "2835 36В 1 Вт"
+      }
+    },
+    {
+      "key": "gspec",
+      "label": {
+        "zh": "标准品规格（销售三部指导价表）",
+        "en": "Standard product list",
+        "ru": "Стандартные позиции"
+      }
+    },
+    {
+      "key": "gdatasheet",
+      "label": {
+        "zh": "规格书技术参数",
+        "en": "Datasheet parameters",
+        "ru": "Параметры спецификации"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "led-mk4pm-ah",
+      "name": {
+        "zh": "MK4PM-AH",
+        "en": "MK4PM-AH",
+        "ru": "MK4PM-AH"
+      },
+      "subtitle": {
+        "zh": "7000K/RA:80 · 26-28 LM",
+        "en": "7000K/RA:80 · 26-28 LM",
+        "ru": "7000K/RA:80 · 26-28 LM"
+      },
+      "code": "MK4PM-AH",
+      "group": "g3v02",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "26-28"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "7000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "717"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.2W"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "id": "led-mk4pm-ah-2",
+      "name": {
+        "zh": "MK4PM-AH",
+        "en": "MK4PM-AH",
+        "ru": "MK4PM-AH"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 26-28 LM",
+        "en": "6500K/RA:80 · 26-28 LM",
+        "ru": "6500K/RA:80 · 26-28 LM"
+      },
+      "code": "MK4PM-AH",
+      "group": "g3v02",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "26-28"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "717"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.2W"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "id": "led-mk4tm-ah",
+      "name": {
+        "zh": "MK4TM-AH",
+        "en": "MK4TM-AH",
+        "ru": "MK4TM-AH"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 26-28 LM",
+        "en": "4000K/RA:80 · 26-28 LM",
+        "ru": "4000K/RA:80 · 26-28 LM"
+      },
+      "code": "MK4TM-AH",
+      "group": "g3v02",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "26-28"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "717"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.2W"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "id": "led-mk4vm-ag",
+      "name": {
+        "zh": "MK4VM-AG",
+        "en": "MK4VM-AG",
+        "ru": "MK4VM-AG"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 25-27 LM",
+        "en": "3000K/RA:80 · 25-27 LM",
+        "ru": "3000K/RA:80 · 25-27 LM"
+      },
+      "code": "MK4VM-AG",
+      "group": "g3v02",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "25-27"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "717"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.2W"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "id": "led-mk4pm-aj",
+      "name": {
+        "zh": "MK4PM-AJ",
+        "en": "MK4PM-AJ",
+        "ru": "MK4PM-AJ"
+      },
+      "subtitle": {
+        "zh": "7000K/RA:80 · 28-30 LM",
+        "en": "7000K/RA:80 · 28-30 LM",
+        "ru": "7000K/RA:80 · 28-30 LM"
+      },
+      "code": "MK4PM-AJ",
+      "group": "g3v02",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "28-30"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "7000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "818"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.2W"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "id": "led-mk4pm-aj-2",
+      "name": {
+        "zh": "MK4PM-AJ",
+        "en": "MK4PM-AJ",
+        "ru": "MK4PM-AJ"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 28-30 LM",
+        "en": "6500K/RA:80 · 28-30 LM",
+        "ru": "6500K/RA:80 · 28-30 LM"
+      },
+      "code": "MK4PM-AJ",
+      "group": "g3v02",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "28-30"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "818"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.2W"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "id": "led-mk4tm-aj",
+      "name": {
+        "zh": "MK4TM-AJ",
+        "en": "MK4TM-AJ",
+        "ru": "MK4TM-AJ"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 28-30 LM",
+        "en": "4000K/RA:80 · 28-30 LM",
+        "ru": "4000K/RA:80 · 28-30 LM"
+      },
+      "code": "MK4TM-AJ",
+      "group": "g3v02",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "28-30"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "818"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.2W"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "id": "led-mk4vm-ah",
+      "name": {
+        "zh": "MK4VM-AH",
+        "en": "MK4VM-AH",
+        "ru": "MK4VM-AH"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 26-28 LM",
+        "en": "3000K/RA:80 · 26-28 LM",
+        "ru": "3000K/RA:80 · 26-28 LM"
+      },
+      "code": "MK4VM-AH",
+      "group": "g3v02",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "26-28"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "818"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.2W"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "id": "led-mk8pm-cf",
+      "name": {
+        "zh": "MK8PM-CF",
+        "en": "MK8PM-CF",
+        "ru": "MK8PM-CF"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 60-65 LM",
+        "en": "6500K/RA:80 · 60-65 LM",
+        "ru": "6500K/RA:80 · 60-65 LM"
+      },
+      "code": "MK8PM-CF",
+      "group": "g3v05",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "60-65"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "id": "led-mk8rm-cf",
+      "name": {
+        "zh": "MK8RM-CF",
+        "en": "MK8RM-CF",
+        "ru": "MK8RM-CF"
+      },
+      "subtitle": {
+        "zh": "5000K/RA:80 · 60-65 LM",
+        "en": "5000K/RA:80 · 60-65 LM",
+        "ru": "5000K/RA:80 · 60-65 LM"
+      },
+      "code": "MK8RM-CF",
+      "group": "g3v05",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "60-65"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "5000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "id": "led-mk8tm-cf",
+      "name": {
+        "zh": "MK8TM-CF",
+        "en": "MK8TM-CF",
+        "ru": "MK8TM-CF"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 60-65 LM",
+        "en": "4000K/RA:80 · 60-65 LM",
+        "ru": "4000K/RA:80 · 60-65 LM"
+      },
+      "code": "MK8TM-CF",
+      "group": "g3v05",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "60-65"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "id": "led-mk8vm-ce",
+      "name": {
+        "zh": "MK8VM-CE",
+        "en": "MK8VM-CE",
+        "ru": "MK8VM-CE"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 55-60 LM",
+        "en": "3000K/RA:80 · 55-60 LM",
+        "ru": "3000K/RA:80 · 55-60 LM"
+      },
+      "code": "MK8VM-CE",
+      "group": "g3v05",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "55-60"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "id": "led-mk8pm-cg",
+      "name": {
+        "zh": "MK8PM-CG",
+        "en": "MK8PM-CG",
+        "ru": "MK8PM-CG"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 65-70 LM",
+        "en": "6500K/RA:80 · 65-70 LM",
+        "ru": "6500K/RA:80 · 65-70 LM"
+      },
+      "code": "MK8PM-CG",
+      "group": "g3v05",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "65-70"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 13
+    },
+    {
+      "id": "led-mk8tm-cg",
+      "name": {
+        "zh": "MK8TM-CG",
+        "en": "MK8TM-CG",
+        "ru": "MK8TM-CG"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 65-70 LM",
+        "en": "4000K/RA:80 · 65-70 LM",
+        "ru": "4000K/RA:80 · 65-70 LM"
+      },
+      "code": "MK8TM-CG",
+      "group": "g3v05",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "65-70"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 14
+    },
+    {
+      "id": "led-mk8vm-cf",
+      "name": {
+        "zh": "MK8VM-CF",
+        "en": "MK8VM-CF",
+        "ru": "MK8VM-CF"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 60-65 LM",
+        "en": "3000K/RA:80 · 60-65 LM",
+        "ru": "3000K/RA:80 · 60-65 LM"
+      },
+      "code": "MK8VM-CF",
+      "group": "g3v05",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "60-65"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 15
+    },
+    {
+      "id": "led-mk8pm-ci",
+      "name": {
+        "zh": "MK8PM-CI",
+        "en": "MK8PM-CI",
+        "ru": "MK8PM-CI"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 75-80 LM",
+        "en": "6500K/RA:80 · 75-80 LM",
+        "ru": "6500K/RA:80 · 75-80 LM"
+      },
+      "code": "MK8PM-CI",
+      "group": "g3v05h",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "75-80"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W-1W"
+        }
+      ],
+      "order": 16
+    },
+    {
+      "id": "led-mk8rm-ci",
+      "name": {
+        "zh": "MK8RM-CI",
+        "en": "MK8RM-CI",
+        "ru": "MK8RM-CI"
+      },
+      "subtitle": {
+        "zh": "5000K/RA:80 · 75-80 LM",
+        "en": "5000K/RA:80 · 75-80 LM",
+        "ru": "5000K/RA:80 · 75-80 LM"
+      },
+      "code": "MK8RM-CI",
+      "group": "g3v05h",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "75-80"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "5000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W-1W"
+        }
+      ],
+      "order": 17
+    },
+    {
+      "id": "led-mk8tm-ci",
+      "name": {
+        "zh": "MK8TM-CI",
+        "en": "MK8TM-CI",
+        "ru": "MK8TM-CI"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 75-80 LM",
+        "en": "4000K/RA:80 · 75-80 LM",
+        "ru": "4000K/RA:80 · 75-80 LM"
+      },
+      "code": "MK8TM-CI",
+      "group": "g3v05h",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "75-80"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W-1W"
+        }
+      ],
+      "order": 18
+    },
+    {
+      "id": "led-mk8vm-ch",
+      "name": {
+        "zh": "MK8VM-CH",
+        "en": "MK8VM-CH",
+        "ru": "MK8VM-CH"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 70-75 LM",
+        "en": "3000K/RA:80 · 70-75 LM",
+        "ru": "3000K/RA:80 · 70-75 LM"
+      },
+      "code": "MK8VM-CH",
+      "group": "g3v05h",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "70-75"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "3V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W-1W"
+        }
+      ],
+      "order": 19
+    },
+    {
+      "id": "led-mk7cl-ff",
+      "name": {
+        "zh": "MK7CL-FF",
+        "en": "MK7CL-FF",
+        "ru": "MK7CL-FF"
+      },
+      "subtitle": {
+        "zh": "9500K/RA:70 · 110-120 LM",
+        "en": "9500K/RA:70 · 110-120 LM",
+        "ru": "9500K/RA:70 · 110-120 LM"
+      },
+      "code": "MK7CL-FF",
+      "group": "g6v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "110-120"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "9500K/RA:70"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "822*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 20
+    },
+    {
+      "id": "led-mk7pl-fg",
+      "name": {
+        "zh": "MK7PL-FG",
+        "en": "MK7PL-FG",
+        "ru": "MK7PL-FG"
+      },
+      "subtitle": {
+        "zh": "7500K/RA:70 · 115-125 LM",
+        "en": "7500K/RA:70 · 115-125 LM",
+        "ru": "7500K/RA:70 · 115-125 LM"
+      },
+      "code": "MK7PL-FG",
+      "group": "g6v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "115-125"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "7500K/RA:70"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "822*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 21
+    },
+    {
+      "id": "led-mk7pm-ff",
+      "name": {
+        "zh": "MK7PM-FF",
+        "en": "MK7PM-FF",
+        "ru": "MK7PM-FF"
+      },
+      "subtitle": {
+        "zh": "7000K/RA:80 · 110-120 LM",
+        "en": "7000K/RA:80 · 110-120 LM",
+        "ru": "7000K/RA:80 · 110-120 LM"
+      },
+      "code": "MK7PM-FF",
+      "group": "g6v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "110-120"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "7000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "822*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 22
+    },
+    {
+      "id": "led-mk7pm-ff-2",
+      "name": {
+        "zh": "MK7PM-FF",
+        "en": "MK7PM-FF",
+        "ru": "MK7PM-FF"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 110-120 LM",
+        "en": "6500K/RA:80 · 110-120 LM",
+        "ru": "6500K/RA:80 · 110-120 LM"
+      },
+      "code": "MK7PM-FF",
+      "group": "g6v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "110-120"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "822*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 23
+    },
+    {
+      "id": "led-mk7tm-ff",
+      "name": {
+        "zh": "MK7TM-FF",
+        "en": "MK7TM-FF",
+        "ru": "MK7TM-FF"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 110-120 LM",
+        "en": "4000K/RA:80 · 110-120 LM",
+        "ru": "4000K/RA:80 · 110-120 LM"
+      },
+      "code": "MK7TM-FF",
+      "group": "g6v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "110-120"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "822*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 24
+    },
+    {
+      "id": "led-mk7tm-fd",
+      "name": {
+        "zh": "MK7TM-FD",
+        "en": "MK7TM-FD",
+        "ru": "MK7TM-FD"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 100-110 LM",
+        "en": "3000K/RA:80 · 100-110 LM",
+        "ru": "3000K/RA:80 · 100-110 LM"
+      },
+      "code": "MK7TM-FD",
+      "group": "g6v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "100-110"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "822*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 25
+    },
+    {
+      "id": "led-mk7cl-fi",
+      "name": {
+        "zh": "MK7CL-FI",
+        "en": "MK7CL-FI",
+        "ru": "MK7CL-FI"
+      },
+      "subtitle": {
+        "zh": "8000K/RA:70 · 125-135 LM",
+        "en": "8000K/RA:70 · 125-135 LM",
+        "ru": "8000K/RA:70 · 125-135 LM"
+      },
+      "code": "MK7CL-FI",
+      "group": "g6v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "125-135"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "8000K/RA:70"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 26
+    },
+    {
+      "id": "led-mk7pm-fh",
+      "name": {
+        "zh": "MK7PM-FH",
+        "en": "MK7PM-FH",
+        "ru": "MK7PM-FH"
+      },
+      "subtitle": {
+        "zh": "7000K/RA:80 · 120-130 LM",
+        "en": "7000K/RA:80 · 120-130 LM",
+        "ru": "7000K/RA:80 · 120-130 LM"
+      },
+      "code": "MK7PM-FH",
+      "group": "g6v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "120-130"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "7000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 27
+    },
+    {
+      "id": "led-mk7pm-fh-2",
+      "name": {
+        "zh": "MK7PM-FH",
+        "en": "MK7PM-FH",
+        "ru": "MK7PM-FH"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 120-130 LM",
+        "en": "6500K/RA:80 · 120-130 LM",
+        "ru": "6500K/RA:80 · 120-130 LM"
+      },
+      "code": "MK7PM-FH",
+      "group": "g6v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "120-130"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 28
+    },
+    {
+      "id": "led-mk7tm-fh",
+      "name": {
+        "zh": "MK7TM-FH",
+        "en": "MK7TM-FH",
+        "ru": "MK7TM-FH"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 120-130 LM",
+        "en": "4000K/RA:80 · 120-130 LM",
+        "ru": "4000K/RA:80 · 120-130 LM"
+      },
+      "code": "MK7TM-FH",
+      "group": "g6v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "120-130"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 29
+    },
+    {
+      "id": "led-mk7vm-ff",
+      "name": {
+        "zh": "MK7VM-FF",
+        "en": "MK7VM-FF",
+        "ru": "MK7VM-FF"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 110-120 LM",
+        "en": "3000K/RA:80 · 110-120 LM",
+        "ru": "3000K/RA:80 · 110-120 LM"
+      },
+      "code": "MK7VM-FF",
+      "group": "g6v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "110-120"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 30
+    },
+    {
+      "id": "led-mk7pm-fj",
+      "name": {
+        "zh": "MK7PM-FJ",
+        "en": "MK7PM-FJ",
+        "ru": "MK7PM-FJ"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 130-140 LM",
+        "en": "6500K/RA:80 · 130-140 LM",
+        "ru": "6500K/RA:80 · 130-140 LM"
+      },
+      "code": "MK7PM-FJ",
+      "group": "g6v1h",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "130-140"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 31
+    },
+    {
+      "id": "led-mk7tm-fj",
+      "name": {
+        "zh": "MK7TM-FJ",
+        "en": "MK7TM-FJ",
+        "ru": "MK7TM-FJ"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 130-140 LM",
+        "en": "4000K/RA:80 · 130-140 LM",
+        "ru": "4000K/RA:80 · 130-140 LM"
+      },
+      "code": "MK7TM-FJ",
+      "group": "g6v1h",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "130-140"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 32
+    },
+    {
+      "id": "led-mk7vm-fh",
+      "name": {
+        "zh": "MK7VM-FH",
+        "en": "MK7VM-FH",
+        "ru": "MK7VM-FH"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 120-130 LM",
+        "en": "3000K/RA:80 · 120-130 LM",
+        "ru": "3000K/RA:80 · 120-130 LM"
+      },
+      "code": "MK7VM-FH",
+      "group": "g6v1h",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "120-130"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "6V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 33
+    },
+    {
+      "id": "led-mk8pm-gm",
+      "name": {
+        "zh": "MK8PM-GM",
+        "en": "MK8PM-GM",
+        "ru": "MK8PM-GM"
+      },
+      "subtitle": {
+        "zh": "6200K/RA:80 · 145-155 LM",
+        "en": "6200K/RA:80 · 145-155 LM",
+        "ru": "6200K/RA:80 · 145-155 LM"
+      },
+      "code": "MK8PM-GM",
+      "group": "g9v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "145-155"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6200K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 34
+    },
+    {
+      "id": "led-mk8pm-gl",
+      "name": {
+        "zh": "MK8PM-GL",
+        "en": "MK8PM-GL",
+        "ru": "MK8PM-GL"
+      },
+      "subtitle": {
+        "zh": "6200K/RA:80 · 140-150 LM",
+        "en": "6200K/RA:80 · 140-150 LM",
+        "ru": "6200K/RA:80 · 140-150 LM"
+      },
+      "code": "MK8PM-GL",
+      "group": "g9v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "140-150"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6200K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*2+1128"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 35
+    },
+    {
+      "id": "led-mk8pm-gk",
+      "name": {
+        "zh": "MK8PM-GK",
+        "en": "MK8PM-GK",
+        "ru": "MK8PM-GK"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 135-145 LM",
+        "en": "6500K/RA:80 · 135-145 LM",
+        "ru": "6500K/RA:80 · 135-145 LM"
+      },
+      "code": "MK8PM-GK",
+      "group": "g9v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "135-145"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 36
+    },
+    {
+      "id": "led-mk8qm-gk",
+      "name": {
+        "zh": "MK8QM-GK",
+        "en": "MK8QM-GK",
+        "ru": "MK8QM-GK"
+      },
+      "subtitle": {
+        "zh": "5700K/RA:80 · 135-145 LM",
+        "en": "5700K/RA:80 · 135-145 LM",
+        "ru": "5700K/RA:80 · 135-145 LM"
+      },
+      "code": "MK8QM-GK",
+      "group": "g9v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "135-145"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "5700K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 37
+    },
+    {
+      "id": "led-mk8rm-gk",
+      "name": {
+        "zh": "MK8RM-GK",
+        "en": "MK8RM-GK",
+        "ru": "MK8RM-GK"
+      },
+      "subtitle": {
+        "zh": "5000K/RA:80 · 135-145 LM",
+        "en": "5000K/RA:80 · 135-145 LM",
+        "ru": "5000K/RA:80 · 135-145 LM"
+      },
+      "code": "MK8RM-GK",
+      "group": "g9v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "135-145"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "5000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 38
+    },
+    {
+      "id": "led-mk8tm-gk",
+      "name": {
+        "zh": "MK8TM-GK",
+        "en": "MK8TM-GK",
+        "ru": "MK8TM-GK"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 135-145 LM",
+        "en": "4000K/RA:80 · 135-145 LM",
+        "ru": "4000K/RA:80 · 135-145 LM"
+      },
+      "code": "MK8TM-GK",
+      "group": "g9v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "135-145"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 39
+    },
+    {
+      "id": "led-mk8vm-gi",
+      "name": {
+        "zh": "MK8VM-GI",
+        "en": "MK8VM-GI",
+        "ru": "MK8VM-GI"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 125-135 LM",
+        "en": "3000K/RA:80 · 125-135 LM",
+        "ru": "3000K/RA:80 · 125-135 LM"
+      },
+      "code": "MK8VM-GI",
+      "group": "g9v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "125-135"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 40
+    },
+    {
+      "id": "led-mk8pm-gj",
+      "name": {
+        "zh": "MK8PM-GJ",
+        "en": "MK8PM-GJ",
+        "ru": "MK8PM-GJ"
+      },
+      "subtitle": {
+        "zh": "7000K/RA:80 · 130-140 LM",
+        "en": "7000K/RA:80 · 130-140 LM",
+        "ru": "7000K/RA:80 · 130-140 LM"
+      },
+      "code": "MK8PM-GJ",
+      "group": "g9v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "130-140"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "7000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "822*2+1024"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 41
+    },
+    {
+      "id": "led-mk8pm-gj-2",
+      "name": {
+        "zh": "MK8PM-GJ",
+        "en": "MK8PM-GJ",
+        "ru": "MK8PM-GJ"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 130-140 LM",
+        "en": "6500K/RA:80 · 130-140 LM",
+        "ru": "6500K/RA:80 · 130-140 LM"
+      },
+      "code": "MK8PM-GJ",
+      "group": "g9v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "130-140"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "822*2+1024"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 42
+    },
+    {
+      "id": "led-mk8tm-gj",
+      "name": {
+        "zh": "MK8TM-GJ",
+        "en": "MK8TM-GJ",
+        "ru": "MK8TM-GJ"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 130-140 LM",
+        "en": "4000K/RA:80 · 130-140 LM",
+        "ru": "4000K/RA:80 · 130-140 LM"
+      },
+      "code": "MK8TM-GJ",
+      "group": "g9v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "130-140"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "822*2+1024"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 43
+    },
+    {
+      "id": "led-mk8vm-gh",
+      "name": {
+        "zh": "MK8VM-GH",
+        "en": "MK8VM-GH",
+        "ru": "MK8VM-GH"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 120-130 LM",
+        "en": "3000K/RA:80 · 120-130 LM",
+        "ru": "3000K/RA:80 · 120-130 LM"
+      },
+      "code": "MK8VM-GH",
+      "group": "g9v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "120-130"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "822*2+1024"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 44
+    },
+    {
+      "id": "led-mn3pm-gi",
+      "name": {
+        "zh": "MN3PM-GI",
+        "en": "MN3PM-GI",
+        "ru": "MN3PM-GI"
+      },
+      "subtitle": {
+        "zh": "7000K/RA:80 · 125-135 LM",
+        "en": "7000K/RA:80 · 125-135 LM",
+        "ru": "7000K/RA:80 · 125-135 LM"
+      },
+      "code": "MN3PM-GI",
+      "group": "g9v1r",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "125-135"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "7000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 45
+    },
+    {
+      "id": "led-mn3pm-gi-2",
+      "name": {
+        "zh": "MN3PM-GI",
+        "en": "MN3PM-GI",
+        "ru": "MN3PM-GI"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 125-135 LM",
+        "en": "6500K/RA:80 · 125-135 LM",
+        "ru": "6500K/RA:80 · 125-135 LM"
+      },
+      "code": "MN3PM-GI",
+      "group": "g9v1r",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "125-135"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 46
+    },
+    {
+      "id": "led-mn3qm-gh",
+      "name": {
+        "zh": "MN3QM-GH",
+        "en": "MN3QM-GH",
+        "ru": "MN3QM-GH"
+      },
+      "subtitle": {
+        "zh": "6000K/RA:80 · 120-130 LM",
+        "en": "6000K/RA:80 · 120-130 LM",
+        "ru": "6000K/RA:80 · 120-130 LM"
+      },
+      "code": "MN3QM-GH",
+      "group": "g9v1r",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "120-130"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 47
+    },
+    {
+      "id": "led-mn3tm-gh",
+      "name": {
+        "zh": "MN3TM-GH",
+        "en": "MN3TM-GH",
+        "ru": "MN3TM-GH"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 120-130 LM",
+        "en": "4000K/RA:80 · 120-130 LM",
+        "ru": "4000K/RA:80 · 120-130 LM"
+      },
+      "code": "MN3TM-GH",
+      "group": "g9v1r",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "120-130"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 48
+    },
+    {
+      "id": "led-mn3vm-gf",
+      "name": {
+        "zh": "MN3VM-GF",
+        "en": "MN3VM-GF",
+        "ru": "MN3VM-GF"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 110-120 LM",
+        "en": "3000K/RA:80 · 110-120 LM",
+        "ru": "3000K/RA:80 · 110-120 LM"
+      },
+      "code": "MN3VM-GF",
+      "group": "g9v1r",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "110-120"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 49
+    },
+    {
+      "id": "led-mn3ph-ga",
+      "name": {
+        "zh": "MN3PH-GA",
+        "en": "MN3PH-GA",
+        "ru": "MN3PH-GA"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:90 · 105-115 LM",
+        "en": "6500K/RA:90 · 105-115 LM",
+        "ru": "6500K/RA:90 · 105-115 LM"
+      },
+      "code": "MN3PH-GA",
+      "group": "g9v1r",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "105-115"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:90"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 50
+    },
+    {
+      "id": "led-mn3th-ga",
+      "name": {
+        "zh": "MN3TH-GA",
+        "en": "MN3TH-GA",
+        "ru": "MN3TH-GA"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:90 · 115-125 LM",
+        "en": "4000K/RA:90 · 115-125 LM",
+        "ru": "4000K/RA:90 · 115-125 LM"
+      },
+      "code": "MN3TH-GA",
+      "group": "g9v1r",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "115-125"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:90"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 51
+    },
+    {
+      "id": "led-mn3vh-ge",
+      "name": {
+        "zh": "MN3VH-GE",
+        "en": "MN3VH-GE",
+        "ru": "MN3VH-GE"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:90 · 115-125 LM",
+        "en": "3000K/RA:90 · 115-125 LM",
+        "ru": "3000K/RA:90 · 115-125 LM"
+      },
+      "code": "MN3VH-GE",
+      "group": "g9v1r",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "115-125"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:90"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1128*3"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 52
+    },
+    {
+      "id": "led-mk1pm-do",
+      "name": {
+        "zh": "MK1PM-DO",
+        "en": "MK1PM-DO",
+        "ru": "MK1PM-DO"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:90 · 78-83 LM",
+        "en": "6500K/RA:90 · 78-83 LM",
+        "ru": "6500K/RA:90 · 78-83 LM"
+      },
+      "code": "MK1PM-DO",
+      "group": "g9v05r",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "78-83"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:90"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1134"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 53
+    },
+    {
+      "id": "led-mk1tm-do",
+      "name": {
+        "zh": "MK1TM-DO",
+        "en": "MK1TM-DO",
+        "ru": "MK1TM-DO"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:90 · 78-83 LM",
+        "en": "4000K/RA:90 · 78-83 LM",
+        "ru": "4000K/RA:90 · 78-83 LM"
+      },
+      "code": "MK1TM-DO",
+      "group": "g9v05r",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "78-83"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:90"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1134"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 54
+    },
+    {
+      "id": "led-mk1vm-dh",
+      "name": {
+        "zh": "MK1VM-DH",
+        "en": "MK1VM-DH",
+        "ru": "MK1VM-DH"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:90 · 70-75 LM",
+        "en": "3000K/RA:90 · 70-75 LM",
+        "ru": "3000K/RA:90 · 70-75 LM"
+      },
+      "code": "MK1VM-DH",
+      "group": "g9v05r",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "70-75"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:90"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "9V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1134"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 55
+    },
+    {
+      "id": "led-mn3pm-ls",
+      "name": {
+        "zh": "MN3PM-LS",
+        "en": "MN3PM-LS",
+        "ru": "MN3PM-LS"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 180-190 LM",
+        "en": "6500K/RA:80 · 180-190 LM",
+        "ru": "6500K/RA:80 · 180-190 LM"
+      },
+      "code": "MN3PM-LS",
+      "group": "g12v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "180-190"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "12V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*4"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 56
+    },
+    {
+      "id": "led-mn3qm-ls",
+      "name": {
+        "zh": "MN3QM-LS",
+        "en": "MN3QM-LS",
+        "ru": "MN3QM-LS"
+      },
+      "subtitle": {
+        "zh": "6000K/RA:80 · 180-190 LM",
+        "en": "6000K/RA:80 · 180-190 LM",
+        "ru": "6000K/RA:80 · 180-190 LM"
+      },
+      "code": "MN3QM-LS",
+      "group": "g12v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "180-190"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "12V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*4"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 57
+    },
+    {
+      "id": "led-mn3tm-ls",
+      "name": {
+        "zh": "MN3TM-LS",
+        "en": "MN3TM-LS",
+        "ru": "MN3TM-LS"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 180-190 LM",
+        "en": "4000K/RA:80 · 180-190 LM",
+        "ru": "4000K/RA:80 · 180-190 LM"
+      },
+      "code": "MN3TM-LS",
+      "group": "g12v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "180-190"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "12V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*4"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 58
+    },
+    {
+      "id": "led-mn3vm-lr",
+      "name": {
+        "zh": "MN3VM-LR",
+        "en": "MN3VM-LR",
+        "ru": "MN3VM-LR"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 170-180 LM",
+        "en": "3000K/RA:80 · 170-180 LM",
+        "ru": "3000K/RA:80 · 170-180 LM"
+      },
+      "code": "MN3VM-LR",
+      "group": "g12v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "170-180"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "12V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1024*4"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 59
+    },
+    {
+      "id": "led-mk1pm-eh",
+      "name": {
+        "zh": "MK1PM-EH",
+        "en": "MK1PM-EH",
+        "ru": "MK1PM-EH"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 70-75 LM",
+        "en": "6500K/RA:80 · 70-75 LM",
+        "ru": "6500K/RA:80 · 70-75 LM"
+      },
+      "code": "MK1PM-EH",
+      "group": "g18v05",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "70-75"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1322"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 60
+    },
+    {
+      "id": "led-mk1tm-eh",
+      "name": {
+        "zh": "MK1TM-EH",
+        "en": "MK1TM-EH",
+        "ru": "MK1TM-EH"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 70-75 LM",
+        "en": "4000K/RA:80 · 70-75 LM",
+        "ru": "4000K/RA:80 · 70-75 LM"
+      },
+      "code": "MK1TM-EH",
+      "group": "g18v05",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "70-75"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1322"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 61
+    },
+    {
+      "id": "led-mk1vm-eg",
+      "name": {
+        "zh": "MK1VM-EG",
+        "en": "MK1VM-EG",
+        "ru": "MK1VM-EG"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 65-70 LM",
+        "en": "3000K/RA:80 · 65-70 LM",
+        "ru": "3000K/RA:80 · 65-70 LM"
+      },
+      "code": "MK1VM-EG",
+      "group": "g18v05",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "65-70"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1322"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "0.5W"
+        }
+      ],
+      "order": 62
+    },
+    {
+      "id": "led-mk7cl-he",
+      "name": {
+        "zh": "MK7CL-HE",
+        "en": "MK7CL-HE",
+        "ru": "MK7CL-HE"
+      },
+      "subtitle": {
+        "zh": "10000K/RA:70 · 105-115 LM",
+        "en": "10000K/RA:70 · 105-115 LM",
+        "ru": "10000K/RA:70 · 105-115 LM"
+      },
+      "code": "MK7CL-HE",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "105-115"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "10000K/RA:70"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1016*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 63
+    },
+    {
+      "id": "led-mk7cl-he-2",
+      "name": {
+        "zh": "MK7CL-HE",
+        "en": "MK7CL-HE",
+        "ru": "MK7CL-HE"
+      },
+      "subtitle": {
+        "zh": "9000K/RA:70 · 105-115 LM",
+        "en": "9000K/RA:70 · 105-115 LM",
+        "ru": "9000K/RA:70 · 105-115 LM"
+      },
+      "code": "MK7CL-HE",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "105-115"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "9000K/RA:70"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1016*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 64
+    },
+    {
+      "id": "led-mk7pl-hg",
+      "name": {
+        "zh": "MK7PL-HG",
+        "en": "MK7PL-HG",
+        "ru": "MK7PL-HG"
+      },
+      "subtitle": {
+        "zh": "7000K/RA:70 · 115-125 LM",
+        "en": "7000K/RA:70 · 115-125 LM",
+        "ru": "7000K/RA:70 · 115-125 LM"
+      },
+      "code": "MK7PL-HG",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "115-125"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "7000K/RA:70"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1016*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 65
+    },
+    {
+      "id": "led-mk7vl-he",
+      "name": {
+        "zh": "MK7VL-HE",
+        "en": "MK7VL-HE",
+        "ru": "MK7VL-HE"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:70 · 105-115 LM",
+        "en": "3000K/RA:70 · 105-115 LM",
+        "ru": "3000K/RA:70 · 105-115 LM"
+      },
+      "code": "MK7VL-HE",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "105-115"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:70"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1016*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 66
+    },
+    {
+      "id": "led-mk7pm-hi",
+      "name": {
+        "zh": "MK7PM-HI",
+        "en": "MK7PM-HI",
+        "ru": "MK7PM-HI"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 125-135 LM",
+        "en": "6500K/RA:80 · 125-135 LM",
+        "ru": "6500K/RA:80 · 125-135 LM"
+      },
+      "code": "MK7PM-HI",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "125-135"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1219*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 67
+    },
+    {
+      "id": "led-mk7tm-hi",
+      "name": {
+        "zh": "MK7TM-HI",
+        "en": "MK7TM-HI",
+        "ru": "MK7TM-HI"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 125-135 LM",
+        "en": "4000K/RA:80 · 125-135 LM",
+        "ru": "4000K/RA:80 · 125-135 LM"
+      },
+      "code": "MK7TM-HI",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "125-135"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1219*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 68
+    },
+    {
+      "id": "led-mk7vm-hg",
+      "name": {
+        "zh": "MK7VM-HG",
+        "en": "MK7VM-HG",
+        "ru": "MK7VM-HG"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 115-125 LM",
+        "en": "3000K/RA:80 · 115-125 LM",
+        "ru": "3000K/RA:80 · 115-125 LM"
+      },
+      "code": "MK7VM-HG",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "115-125"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1219*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 69
+    },
+    {
+      "id": "led-mk7pm-hl-r",
+      "name": {
+        "zh": "MK7PM-HL(R)",
+        "en": "MK7PM-HL(R)",
+        "ru": "MK7PM-HL(R)"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 140-150 LM",
+        "en": "6500K/RA:80 · 140-150 LM",
+        "ru": "6500K/RA:80 · 140-150 LM"
+      },
+      "code": "MK7PM-HL(R)",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "140-150"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1322*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 70
+    },
+    {
+      "id": "led-mk7tm-hl-r",
+      "name": {
+        "zh": "MK7TM-HL(R)",
+        "en": "MK7TM-HL(R)",
+        "ru": "MK7TM-HL(R)"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 140-150 LM",
+        "en": "4000K/RA:80 · 140-150 LM",
+        "ru": "4000K/RA:80 · 140-150 LM"
+      },
+      "code": "MK7TM-HL(R)",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "140-150"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1322*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 71
+    },
+    {
+      "id": "led-mk7vm-hj-r",
+      "name": {
+        "zh": "MK7VM-HJ(R)",
+        "en": "MK7VM-HJ(R)",
+        "ru": "MK7VM-HJ(R)"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 130-140 LM",
+        "en": "3000K/RA:80 · 130-140 LM",
+        "ru": "3000K/RA:80 · 130-140 LM"
+      },
+      "code": "MK7VM-HJ(R)",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "130-140"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1322*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 72
+    },
+    {
+      "id": "led-mk7pm-hn",
+      "name": {
+        "zh": "MK7PM-HN",
+        "en": "MK7PM-HN",
+        "ru": "MK7PM-HN"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 150-160 LM",
+        "en": "6500K/RA:80 · 150-160 LM",
+        "ru": "6500K/RA:80 · 150-160 LM"
+      },
+      "code": "MK7PM-HN",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "150-160"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1134*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 73
+    },
+    {
+      "id": "led-mk7tm-hn",
+      "name": {
+        "zh": "MK7TM-HN",
+        "en": "MK7TM-HN",
+        "ru": "MK7TM-HN"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 150-160 LM",
+        "en": "4000K/RA:80 · 150-160 LM",
+        "ru": "4000K/RA:80 · 150-160 LM"
+      },
+      "code": "MK7TM-HN",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "150-160"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1134*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 74
+    },
+    {
+      "id": "led-mk7vm-hl",
+      "name": {
+        "zh": "MK7VM-HL",
+        "en": "MK7VM-HL",
+        "ru": "MK7VM-HL"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 140-150 LM",
+        "en": "3000K/RA:80 · 140-150 LM",
+        "ru": "3000K/RA:80 · 140-150 LM"
+      },
+      "code": "MK7VM-HL",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "140-150"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1134*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 75
+    },
+    {
+      "id": "led-mk7pm-ho",
+      "name": {
+        "zh": "MK7PM-HO",
+        "en": "MK7PM-HO",
+        "ru": "MK7PM-HO"
+      },
+      "subtitle": {
+        "zh": "6200K/RA:80 · 155-165 LM",
+        "en": "6200K/RA:80 · 155-165 LM",
+        "ru": "6200K/RA:80 · 155-165 LM"
+      },
+      "code": "MK7PM-HO",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "155-165"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6200K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1134*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 76
+    },
+    {
+      "id": "led-mk7pm-hp-r",
+      "name": {
+        "zh": "MK7PM-HP(R)",
+        "en": "MK7PM-HP(R)",
+        "ru": "MK7PM-HP(R)"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 160-170 LM",
+        "en": "6500K/RA:80 · 160-170 LM",
+        "ru": "6500K/RA:80 · 160-170 LM"
+      },
+      "code": "MK7PM-HP(R)",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "160-170"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1827*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 77
+    },
+    {
+      "id": "led-mk7tm-hp-r",
+      "name": {
+        "zh": "MK7TM-HP(R)",
+        "en": "MK7TM-HP(R)",
+        "ru": "MK7TM-HP(R)"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 160-170 LM",
+        "en": "4000K/RA:80 · 160-170 LM",
+        "ru": "4000K/RA:80 · 160-170 LM"
+      },
+      "code": "MK7TM-HP(R)",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "160-170"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1827*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 78
+    },
+    {
+      "id": "led-mk7vm-hn-r",
+      "name": {
+        "zh": "MK7VM-HN(R)",
+        "en": "MK7VM-HN(R)",
+        "ru": "MK7VM-HN(R)"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 150-160 LM",
+        "en": "3000K/RA:80 · 150-160 LM",
+        "ru": "3000K/RA:80 · 150-160 LM"
+      },
+      "code": "MK7VM-HN(R)",
+      "group": "g18v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "150-160"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "18V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1827*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 79
+    },
+    {
+      "id": "led-mk7cl-je",
+      "name": {
+        "zh": "MK7CL-JE",
+        "en": "MK7CL-JE",
+        "ru": "MK7CL-JE"
+      },
+      "subtitle": {
+        "zh": "10000K/RA:70 · 105-115 LM",
+        "en": "10000K/RA:70 · 105-115 LM",
+        "ru": "10000K/RA:70 · 105-115 LM"
+      },
+      "code": "MK7CL-JE",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "105-115"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "10000K/RA:70"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1016*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 80
+    },
+    {
+      "id": "led-mk7cl-je-2",
+      "name": {
+        "zh": "MK7CL-JE",
+        "en": "MK7CL-JE",
+        "ru": "MK7CL-JE"
+      },
+      "subtitle": {
+        "zh": "9000K/RA:70 · 105-115 LM",
+        "en": "9000K/RA:70 · 105-115 LM",
+        "ru": "9000K/RA:70 · 105-115 LM"
+      },
+      "code": "MK7CL-JE",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "105-115"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "9000K/RA:70"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1016*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 81
+    },
+    {
+      "id": "led-mk7pl-jg",
+      "name": {
+        "zh": "MK7PL-JG",
+        "en": "MK7PL-JG",
+        "ru": "MK7PL-JG"
+      },
+      "subtitle": {
+        "zh": "7000K/RA:70 · 115-125 LM",
+        "en": "7000K/RA:70 · 115-125 LM",
+        "ru": "7000K/RA:70 · 115-125 LM"
+      },
+      "code": "MK7PL-JG",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "115-125"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "7000K/RA:70"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1016*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 82
+    },
+    {
+      "id": "led-mk7vl-je",
+      "name": {
+        "zh": "MK7VL-JE",
+        "en": "MK7VL-JE",
+        "ru": "MK7VL-JE"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:70 · 105-115 LM",
+        "en": "3000K/RA:70 · 105-115 LM",
+        "ru": "3000K/RA:70 · 105-115 LM"
+      },
+      "code": "MK7VL-JE",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "105-115"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:70"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1016*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 83
+    },
+    {
+      "id": "led-mk7pm-ji",
+      "name": {
+        "zh": "MK7PM-JI",
+        "en": "MK7PM-JI",
+        "ru": "MK7PM-JI"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 125-135 LM",
+        "en": "6500K/RA:80 · 125-135 LM",
+        "ru": "6500K/RA:80 · 125-135 LM"
+      },
+      "code": "MK7PM-JI",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "125-135"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1219*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 84
+    },
+    {
+      "id": "led-mk7tm-ji",
+      "name": {
+        "zh": "MK7TM-JI",
+        "en": "MK7TM-JI",
+        "ru": "MK7TM-JI"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 125-135 LM",
+        "en": "4000K/RA:80 · 125-135 LM",
+        "ru": "4000K/RA:80 · 125-135 LM"
+      },
+      "code": "MK7TM-JI",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "125-135"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1219*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 85
+    },
+    {
+      "id": "led-mk7vm-jg",
+      "name": {
+        "zh": "MK7VM-JG",
+        "en": "MK7VM-JG",
+        "ru": "MK7VM-JG"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 115-125 LM",
+        "en": "3000K/RA:80 · 115-125 LM",
+        "ru": "3000K/RA:80 · 115-125 LM"
+      },
+      "code": "MK7VM-JG",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "115-125"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1219*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 86
+    },
+    {
+      "id": "led-mk7pm-jl-r",
+      "name": {
+        "zh": "MK7PM-JL(R)",
+        "en": "MK7PM-JL(R)",
+        "ru": "MK7PM-JL(R)"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 140-150 LM",
+        "en": "6500K/RA:80 · 140-150 LM",
+        "ru": "6500K/RA:80 · 140-150 LM"
+      },
+      "code": "MK7PM-JL(R)",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "140-150"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1322*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 87
+    },
+    {
+      "id": "led-mk7tm-jl-r",
+      "name": {
+        "zh": "MK7TM-JL(R)",
+        "en": "MK7TM-JL(R)",
+        "ru": "MK7TM-JL(R)"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 140-150 LM",
+        "en": "4000K/RA:80 · 140-150 LM",
+        "ru": "4000K/RA:80 · 140-150 LM"
+      },
+      "code": "MK7TM-JL(R)",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "140-150"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1322*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 88
+    },
+    {
+      "id": "led-mk7vm-jc-r",
+      "name": {
+        "zh": "MK7VM-JC(R)",
+        "en": "MK7VM-JC(R)",
+        "ru": "MK7VM-JC(R)"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 130-140 LM",
+        "en": "3000K/RA:80 · 130-140 LM",
+        "ru": "3000K/RA:80 · 130-140 LM"
+      },
+      "code": "MK7VM-JC(R)",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "130-140"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1322*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 89
+    },
+    {
+      "id": "led-mk7pm-jp",
+      "name": {
+        "zh": "MK7PM-JP",
+        "en": "MK7PM-JP",
+        "ru": "MK7PM-JP"
+      },
+      "subtitle": {
+        "zh": "6500K/RA:80 · 160-170 LM",
+        "en": "6500K/RA:80 · 160-170 LM",
+        "ru": "6500K/RA:80 · 160-170 LM"
+      },
+      "code": "MK7PM-JP",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "160-170"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "6500K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1827*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 90
+    },
+    {
+      "id": "led-mk7tm-jp",
+      "name": {
+        "zh": "MK7TM-JP",
+        "en": "MK7TM-JP",
+        "ru": "MK7TM-JP"
+      },
+      "subtitle": {
+        "zh": "4000K/RA:80 · 160-170 LM",
+        "en": "4000K/RA:80 · 160-170 LM",
+        "ru": "4000K/RA:80 · 160-170 LM"
+      },
+      "code": "MK7TM-JP",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "160-170"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "4000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1827*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 91
+    },
+    {
+      "id": "led-mk7vm-jn-r",
+      "name": {
+        "zh": "MK7VM-JN(R)",
+        "en": "MK7VM-JN(R)",
+        "ru": "MK7VM-JN(R)"
+      },
+      "subtitle": {
+        "zh": "3000K/RA:80 · 150-160 LM",
+        "en": "3000K/RA:80 · 150-160 LM",
+        "ru": "3000K/RA:80 · 150-160 LM"
+      },
+      "code": "MK7VM-JN(R)",
+      "group": "g36v1",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "亮度 / lm",
+            "en": "Luminous flux / lm",
+            "ru": "Световой поток / лм"
+          },
+          "v": "150-160"
+        },
+        {
+          "k": {
+            "zh": "色温 / 显指",
+            "en": "CCT / CRI",
+            "ru": "Цветовая температура / Ra"
+          },
+          "v": "3000K/RA:80"
+        },
+        {
+          "k": {
+            "zh": "电压",
+            "en": "Voltage",
+            "ru": "Напряжение"
+          },
+          "v": "36V"
+        },
+        {
+          "k": {
+            "zh": "芯片尺寸",
+            "en": "Chip size",
+            "ru": "Размер чипа"
+          },
+          "v": "1827*2"
+        },
+        {
+          "k": {
+            "zh": "功率",
+            "en": "Power",
+            "ru": "Мощность"
+          },
+          "v": "1W"
+        }
+      ],
+      "order": 92
+    },
+    {
+      "id": "led-ds-1",
+      "name": {
+        "zh": "MK1XM-CX 封装尺寸",
+        "en": "MK1XM-CX 封装尺寸",
+        "ru": "MK1XM-CX 封装尺寸"
+      },
+      "subtitle": {
+        "zh": "2835 / 0.5W TOP LED",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "MK1XM-CX 封装尺寸",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "3.48 × 2.74 × 0.7 mm"
+        },
+        {
+          "k": {
+            "zh": "条件 / 说明",
+            "en": "Condition",
+            "ru": "Условие"
+          },
+          "v": "2835 / 0.5W TOP LED"
+        }
+      ],
+      "order": 93
+    },
+    {
+      "id": "led-ds-2",
+      "name": {
+        "zh": "正向电流 IF",
+        "en": "正向电流 IF",
+        "ru": "正向电流 IF"
+      },
+      "subtitle": {
+        "zh": "0.5W TOP LED 规格书",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "正向电流 IF",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "150 mA"
+        },
+        {
+          "k": {
+            "zh": "条件 / 说明",
+            "en": "Condition",
+            "ru": "Условие"
+          },
+          "v": "0.5W TOP LED 规格书"
+        }
+      ],
+      "order": 94
+    },
+    {
+      "id": "led-ds-3",
+      "name": {
+        "zh": "峰值脉冲电流 IFP",
+        "en": "峰值脉冲电流 IFP",
+        "ru": "峰值脉冲电流 IFP"
+      },
+      "subtitle": {
+        "zh": "Duty 1/10, pulse width 10ms",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "峰值脉冲电流 IFP",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "300 mA"
+        },
+        {
+          "k": {
+            "zh": "条件 / 说明",
+            "en": "Condition",
+            "ru": "Условие"
+          },
+          "v": "Duty 1/10, pulse width 10ms"
+        }
+      ],
+      "order": 95
+    },
+    {
+      "id": "led-ds-4",
+      "name": {
+        "zh": "工作环境温度 Topr",
+        "en": "工作环境温度 Topr",
+        "ru": "工作环境温度 Topr"
+      },
+      "subtitle": {
+        "zh": "BMTC 规格书",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "工作环境温度 Topr",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "-40 ~ +85 ℃"
+        }
+      ],
+      "order": 96
+    },
+    {
+      "id": "led-ds-5",
+      "name": {
+        "zh": "储存温度 Tstg",
+        "en": "储存温度 Tstg",
+        "ru": "储存温度 Tstg"
+      },
+      "subtitle": {
+        "zh": "BMTC 规格书",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "储存温度 Tstg",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "-40 ~ +85 ℃"
+        }
+      ],
+      "order": 97
+    },
+    {
+      "id": "led-ds-6",
+      "name": {
+        "zh": "结点温度 Tj",
+        "en": "结点温度 Tj",
+        "ru": "结点温度 Tj"
+      },
+      "subtitle": {
+        "zh": "BMTC 规格书",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "结点温度 Tj",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "150 ℃"
+        }
+      ],
+      "order": 98
+    },
+    {
+      "id": "led-ds-7",
+      "name": {
+        "zh": "ESD (HBM)",
+        "en": "ESD (HBM)",
+        "ru": "ESD (HBM)"
+      },
+      "subtitle": {
+        "zh": "BMTC 规格书",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "ESD (HBM)",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "1000 V"
+        }
+      ],
+      "order": 99
+    },
+    {
+      "id": "led-ds-8",
+      "name": {
+        "zh": "功耗 Pd",
+        "en": "功耗 Pd",
+        "ru": "功耗 Pd"
+      },
+      "subtitle": {
+        "zh": "BMTC 规格书",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "功耗 Pd",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "500 mW"
+        }
+      ],
+      "order": 100
+    },
+    {
+      "id": "led-ds-9",
+      "name": {
+        "zh": "可视角 2θ1/2",
+        "en": "可视角 2θ1/2",
+        "ru": "可视角 2θ1/2"
+      },
+      "subtitle": {
+        "zh": "IF=150mA",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "可视角 2θ1/2",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "120 deg"
+        },
+        {
+          "k": {
+            "zh": "条件 / 说明",
+            "en": "Condition",
+            "ru": "Условие"
+          },
+          "v": "IF=150mA"
+        }
+      ],
+      "order": 101
+    },
+    {
+      "id": "led-ds-10",
+      "name": {
+        "zh": "热阻 Rthj-s",
+        "en": "热阻 Rthj-s",
+        "ru": "热阻 Rthj-s"
+      },
+      "subtitle": {
+        "zh": "IF=150mA",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "热阻 Rthj-s",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "40 ℃/W"
+        },
+        {
+          "k": {
+            "zh": "条件 / 说明",
+            "en": "Condition",
+            "ru": "Условие"
+          },
+          "v": "IF=150mA"
+        }
+      ],
+      "order": 102
+    },
+    {
+      "id": "led-ds-11",
+      "name": {
+        "zh": "显指 Ra",
+        "en": "显指 Ra",
+        "ru": "显指 Ra"
+      },
+      "subtitle": {
+        "zh": "IF=150mA",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "显指 Ra",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "80-82"
+        },
+        {
+          "k": {
+            "zh": "条件 / 说明",
+            "en": "Condition",
+            "ru": "Условие"
+          },
+          "v": "IF=150mA"
+        }
+      ],
+      "order": 103
+    },
+    {
+      "id": "led-ds-12",
+      "name": {
+        "zh": "光通量公差",
+        "en": "光通量公差",
+        "ru": "光通量公差"
+      },
+      "subtitle": {
+        "zh": "Bin Code of Luminous Flux 注",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "光通量公差",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "±5%"
+        },
+        {
+          "k": {
+            "zh": "条件 / 说明",
+            "en": "Condition",
+            "ru": "Условие"
+          },
+          "v": "Bin Code of Luminous Flux 注"
+        }
+      ],
+      "order": 104
+    },
+    {
+      "id": "led-ds-13",
+      "name": {
+        "zh": "胶体 / 晶片",
+        "en": "胶体 / 晶片",
+        "ru": "胶体 / 晶片"
+      },
+      "subtitle": {
+        "zh": "Device Selection Guide",
+        "en": "BMTC datasheet",
+        "ru": "Спецификация BMTC"
+      },
+      "code": "胶体 / 晶片",
+      "group": "gdatasheet",
+      "published": true,
+      "image": "",
+      "specs": [
+        {
+          "k": {
+            "zh": "参数值",
+            "en": "Value",
+            "ru": "Значение"
+          },
+          "v": "Silicone / GaN"
+        },
+        {
+          "k": {
+            "zh": "条件 / 说明",
+            "en": "Condition",
+            "ru": "Условие"
+          },
+          "v": "Device Selection Guide"
+        }
+      ],
+      "order": 105
+    }
+  ],
+  "applications": [
+    {
+      "title": {
+        "zh": "室内照明",
+        "en": "Indoor lighting",
+        "ru": "Освещение помещений"
+      },
+      "text": {
+        "zh": "日光灯管、灯条、球泡",
+        "en": "Fluorescent tube, light strip, bulb",
+        "ru": "Трубки, ленты, лампы"
+      }
+    },
+    {
+      "title": {
+        "zh": "商业照明与显示",
+        "en": "Commercial illumination & displays",
+        "ru": "Коммерческое освещение и дисплеи"
+      },
+      "text": {
+        "zh": "广告字、广告灯箱",
+        "en": "Advertising letters, light box",
+        "ru": "Рекламные буквы, световые короба"
+      }
+    },
+    {
+      "title": {
+        "zh": "装饰照明",
+        "en": "Decorative lighting",
+        "ru": "Декоративное освещение"
+      },
+      "text": {
+        "zh": "柔性灯条",
+        "en": "Flexible light strip",
+        "ru": "Гибкие ленты"
+      }
+    },
+    {
+      "title": {
+        "zh": "汽车内部辅助照明",
+        "en": "Automotive interior auxiliary lighting",
+        "ru": "Вспомогательное освещение салона"
+      },
+      "text": {
+        "zh": "车内辅助光源",
+        "en": "Interior auxiliary light",
+        "ru": "Внутренний вспомогательный свет"
+      }
+    }
+  ],
+  "rfq": {
+    "title": {
+      "zh": "按型号索取规格书与报价",
+      "en": "Request datasheet & quotation by part number",
+      "ru": "Запросить спецификацию и цену по номеру"
+    },
+    "btn": {
+      "zh": "按型号发送询价",
+      "en": "Send an inquiry by part number",
+      "ru": "Отправить запрос по номеру"
+    }
+  },
+  "note": {
+    "zh": "以上参数来自供货方规格表、销售标准品规格表及 BMTC《MK1XM-CX 产品规格书》（版本 B2，2021-09-01）。不同表之间存在口径差异，逐型号数据表与光通量分档表可按型号索取。",
+    "en": "Parameters are taken from the supplier specification sheet, the standard-product specification table and the BMTC MK1XM-CX datasheet (Rev. B2, 2021-09-01). Tables use different conventions; per-part-number datasheets and flux bin tables are available on request.",
+    "ru": "Параметры взяты из спецификаций поставщика, таблицы стандартных изделий и спецификации BMTC MK1XM-CX (Rev. B2, 2021-09-01). Таблицы различаются по формату; спецификации по номерам предоставляются по запросу."
+  },
+  "sourceNote": {
+    "zh": "资料来源：兆驰2835-26.xlsx、兆驰2835报价-26.1xlsx.xlsx（深圳市蓝锦光电有限公司）；10月份 标准品销售价格.pdf；MK1XM-CX产品规格书.pdf（江西兆驰光元科技股份有限公司 BMTC）。品牌、商标与规格书著作权归各权利人所有，本站仅作选型与询盘信息展示，不宣称自有工厂、授权或独家代理。",
+    "en": "Sources: supplier specification & quotation sheets (Shenzhen Lanjin Optoelectronics), standard-product price list, and BMTC MK1XM-CX datasheet. Trademarks and datasheet copyrights remain with their respective owners; this site presents selection data only and claims no factory ownership, authorization or exclusivity.",
+    "ru": "Источники: спецификации и прайс-лист поставщика, таблица стандартных изделий и спецификация BMTC MK1XM-CX. Товарные знаки принадлежат правообладателям; сайт не заявляет о собственном производстве или эксклюзивных правах."
+  },
+  "pricePolicy": {
+    "zh": "价格不公开。供货方报价数据仅用于内部核价，不对外展示；实际报价按型号、数量与交期在询盘中确认。",
+    "en": "Prices are not published. Supplier quotation data is used for internal costing only; offers are confirmed per part number, volume and lead time.",
+    "ru": "Цены не публикуются. Расчётные данные поставщика используются только внутри; предложение подтверждается по номеру, объёму и срокам."
+  }
+}
