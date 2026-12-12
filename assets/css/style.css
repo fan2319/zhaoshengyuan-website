@@ -2032,3 +2032,136 @@ body[data-lang="ru"] .x-tab{line-height:1.65}
   .x-apps{grid-template-columns:1fr}.x-rfq{padding:20px}.x-specs-anchor{padding:18px}}
 @media(prefers-reduced-motion:reduce){.x-card,.x-card-top img,.x-btn,.x-tab,.x-quote,.nd-more-a{transition:none}
   .x-card:hover,.x-btn:hover{transform:none}}
+
+/* ============================================================
+   V3.9.1 · 品牌源流下拉：商务高端化 + 文字可读性修复
+   根因：.nd-lead / .nd-desc 未设 color，继承 body 的 --ink:#152233，
+   落在深蓝渐变背景上几乎零对比度；且 .navdrop-in 是 flex 容器，
+   原写 grid-template-columns 不生效。此处一并修正。
+   ============================================================ */
+.navdrop-hg{
+  width:880px;
+  max-width:min(880px, calc(100vw - 140px));
+  left:-64px;
+  padding:0;
+  color:#e9eef3;
+  background:
+    radial-gradient(circle at 88% -10%, rgba(194,161,99,.11), transparent 46%),
+    linear-gradient(158deg, #102a3a 0%, #0a1c29 54%, #0e2534 100%);
+  border:1px solid rgba(194,161,99,.38);
+  border-radius:5px;
+  box-shadow:0 30px 80px rgba(4,14,22,.46),
+             inset 0 1px 0 rgba(226,199,141,.28),
+             inset 0 0 0 1px rgba(255,255,255,.025);
+  overflow:hidden;
+}
+.navdrop-hg::before{ background:#102a3a; border-color:rgba(194,161,99,.38); }
+.navdrop-hg .navdrop-in{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:0;
+  margin:0;
+  padding:30px 32px 26px;
+}
+.navdrop-hg .nd-col{
+  width:auto;
+  padding:0 26px;
+  border-right:1px solid rgba(194,161,99,.19);
+  box-sizing:border-box;
+}
+.navdrop-hg .nd-col:first-child{ padding-left:0; }
+.navdrop-hg .nd-col:last-child{ border-right:0; padding-right:0; }
+.navdrop-hg .nd-kicker{
+  font-size:10px;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+  font-weight:700;
+  color:#d8b76b;
+  opacity:1;
+  margin:0 0 18px;
+  padding-left:14px;
+  position:relative;
+}
+.navdrop-hg .nd-kicker::before{
+  content:""; position:absolute; left:0; top:50%;
+  width:8px; height:1px; background:#c2a163;
+}
+.navdrop-hg .nd-lead{
+  display:block;
+  margin:0 0 12px;
+  padding:0 0 15px;
+  border-bottom:1px solid rgba(226,199,141,.16);
+  color:#f4efe4;
+  font-family:var(--serif, Georgia, "Songti SC", serif);
+  font-size:19px;
+  font-weight:600;
+  line-height:1.45;
+  letter-spacing:.045em;
+  text-decoration:none;
+  transition:color .28s ease;
+}
+.navdrop-hg .nd-lead:hover{ color:#e8cd94; }
+.navdrop-hg .nd-desc{
+  font-size:13px;
+  line-height:1.95;
+  letter-spacing:.02em;
+  color:rgba(226,235,242,.82);
+  opacity:1;
+  margin:0 0 18px;
+  min-height:76px;
+}
+.navdrop-hg .nd-sub{
+  display:inline-block;
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.09em;
+  color:#d8b76b;
+  text-decoration:none;
+  padding-bottom:5px;
+  border-bottom:1px solid rgba(194,161,99,.42);
+  transition:color .25s, border-color .25s, transform .25s;
+}
+.navdrop-hg .nd-sub:hover{ color:#f0dcae; border-color:#f0dcae; transform:translateX(3px); }
+.navdrop-hg .nd-foot{
+  margin:0;
+  border-top:1px solid rgba(194,161,99,.22);
+  background:rgba(255,255,255,.018);
+  padding:14px 32px 16px;
+  text-align:right;
+}
+.navdrop-hg .nd-foot a{
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.12em;
+  color:#d8b76b;
+  text-decoration:none;
+  transition:color .25s;
+}
+.navdrop-hg .nd-foot a:hover{ color:#f0dcae; }
+
+@media (min-width:861px) and (max-width:1000px){
+  .navdrop-hg{ width:720px; left:-60px; }
+  .navdrop-hg .navdrop-in{ padding:24px 22px 20px; }
+  .navdrop-hg .nd-col{ padding:0 16px; }
+  .navdrop-hg .nd-lead{ font-size:17px; }
+  .navdrop-hg .nd-foot{ padding:12px 22px 14px; }
+}
+@media (max-width:860px){
+  .navdrop-hg{ width:auto; left:0; right:0; max-width:none; }
+  .navdrop-hg .navdrop-in{ grid-template-columns:1fr; gap:0; padding:16px 20px; }
+  .navdrop-hg .nd-col{
+    border-right:0;
+    border-bottom:1px solid rgba(194,161,99,.17);
+    padding:16px 0;
+  }
+  .navdrop-hg .nd-col:first-child{ padding-top:0; }
+  .navdrop-hg .nd-col:last-child{ border-bottom:0; padding-bottom:0; }
+  .navdrop-hg .nd-kicker{ margin-bottom:10px; }
+  .navdrop-hg .nd-lead{ font-size:17px; padding-bottom:10px; margin-bottom:8px; }
+  .navdrop-hg .nd-desc{ min-height:0; margin-bottom:12px; }
+  .navdrop-hg .nd-foot{ padding:12px 20px 14px; }
+}
+@media (prefers-reduced-motion:reduce){
+  .navdrop-hg .nd-lead,.navdrop-hg .nd-sub,.navdrop-hg .nd-foot a{ transition:none; }
+  .navdrop-hg .nd-sub:hover{ transform:none; }
+}
